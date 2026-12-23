@@ -1,0 +1,24 @@
+{
+  "project": ".",
+  "out": "dist",
+  "host": "designs.drewwalsh.com",
+  "title": "Design Library",
+  "required": [
+    "404.html",
+    "AGENT_WORKFLOW.md",
+    "LICENSE",
+    "THIRD_PARTY.md",
+    "_redirects",
+    "apple-touch-icon.png",
+    "catalogue.json",
+    "favicon.svg",
+    "index.html",
+    "llms-full.txt",
+    "llms.txt",
+    "preview.html",
+    "robots.txt",
+    "sitemap.xml",
+    "social-card.jpg"
+  ],
+  "transfer": true
+}

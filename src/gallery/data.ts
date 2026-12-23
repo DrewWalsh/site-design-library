@@ -55,7 +55,7 @@ export const designs = (data as unknown as Design[]).map((design) => ({
   })),
 }));
 export const repository = 'https://github.com/DrewWalsh/site-design-library';
-export const site = 'https://drew-site-design-library.netlify.app';
+export const site = 'https://designs.drewwalsh.com';
 export const families = [...new Set(designs.map((design) => design.family))];
 export function thumbnail(d: Design) {
   return (

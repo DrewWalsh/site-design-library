@@ -6,7 +6,7 @@ export default defineConfig({
   workers: 2,
   fullyParallel: true,
   reporter: [['list'], ['json', { outputFile: 'test-results/results.json' }]],
-  use: {
+  use: { launchOptions: { args: ['--mute-audio'] },
     baseURL: 'http://127.0.0.1:4173',
     headless: true,
     channel: process.env.CI ? undefined : 'msedge',

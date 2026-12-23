@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { renderShareHead, emitSharePages } from './share-head.mjs';
 const designs = JSON.parse(fs.readFileSync('catalogue.json', 'utf8'));
-const site = 'https://drew-site-design-library.netlify.app';
+const site = 'https://designs.drewwalsh.com';
 const escape = (value: string) =>
   value
     .replaceAll('&', '&amp;')

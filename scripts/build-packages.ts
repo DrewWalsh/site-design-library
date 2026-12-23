@@ -12,7 +12,7 @@ const commercialRecords = JSON.parse(
   fs.readFileSync('public/art/commercial-manifest.json', 'utf8'),
 ).assets;
 const cache = new Map<string, Promise<Uint8Array>>();
-const site = 'https://drew-site-design-library.netlify.app';
+const site = 'https://designs.drewwalsh.com';
 fs.mkdirSync('.work/downloads', { recursive: true });
 fs.mkdirSync('.work/download-assets', { recursive: true });
 

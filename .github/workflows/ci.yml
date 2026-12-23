@@ -6,19 +6,60 @@ on:
     branches: [master]
 permissions:
   contents: read
+concurrency:
+  group: drew-site-design-library-checks-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      SITE: drew-site-design-library
+      PROJECT: .
+      OUTPUT: dist
+      RENDER: static
+      SDL_AUDIODRIVER: dummy
+      NUXT_TELEMETRY_DISABLED: '1'
+      PLAYWRIGHT_HTML_OPEN: never
+      CI: 'true'
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
+      - name: Exact source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          version: 11.25.0
-      - uses: actions/setup-node@v4
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Locked Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
-          node-version: 24
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm exec playwright install --with-deps chromium
-      - run: pnpm build
-      - run: pnpm test
+          node-version: '24.22.3'
+          package-manager-cache: false
+      - name: Check inputs
+        if: github.event_name == 'push'
+        run: python3 -I -B .github/frontend/package.py mode
+      - name: Frozen dependencies
+        run: |
+          set -eu
+          npm install --global --ignore-scripts pnpm@11.25.0
+          test "$(pnpm --version)" = "11.25.0"
+          pnpm install --frozen-lockfile
+      - name: Build once
+        run: pnpm build
+      - name: Browser dependencies
+        timeout-minutes: 5
+        run: pnpm exec playwright install --with-deps --only-shell chromium
+      - name: Browser acceptance
+        run: pnpm exec playwright test
+      - name: Required frontend acceptance
+        run: python3 -I -B .github/frontend/accept.py
+      - name: Seal frontend
+        if: github.event_name == 'push'
+        run: python3 -I -B .github/frontend/package.py package
+      - name: Immutable upload
+        if: github.event_name == 'push'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: frontend-drew-site-design-library-${{ github.run_id }}-${{ github.run_attempt }}
+          path: frontend-package/
+          if-no-files-found: error
+          retention-days: 3
+          overwrite: false
