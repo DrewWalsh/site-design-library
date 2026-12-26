@@ -4,11 +4,10 @@
 
 - Source: `https://github.com/DrewWalsh/site-design-library`, production branch `master`.
 - Local workspace: `C:\Users\Drew\Documents\ChatGPT\Design Library`.
-- Netlify site: `drew-site-design-library`, ID `f1b17143-ef7d-48e1-a1e8-b8e7650e2288`.
-- Public URL: `https://drew-site-design-library.netlify.app`.
+- Hetzner serves https://designs.drewwalsh.com/.
 - Tigris bucket: `drew-site-design-library`, reference objects under `references/`.
 - Public image origin: `https://drew-site-design-library.t3.tigrisfiles.io`.
-- Static Vue 3/Vite app. No backend service, database, Hetzner volume, or runtime secrets.
+- Static Vue 3/Vite app. No backend service, database, dedicated volume, or runtime secrets.
 
 ## Build and release
 
@@ -20,15 +19,7 @@ pnpm test
 
 The build generates metadata and public reference packages, checks TypeScript, and builds both gallery and isolated specimen entry points. Published reference images and complete ZIPs are served directly from Tigris. The artifact contains the download index and permanent redirects for legacy ZIP URLs. Built preview pages supply per-specimen metadata, with `preview.html` as the fallback.
 
-Deploy through the existing authenticated Netlify CLI. `.netlify/state.json` is a local link and is ignored by Git.
-
-```sh
-pnpm --package=netlify-cli dlx netlify link --id f1b17143-ef7d-48e1-a1e8-b8e7650e2288
-node C:/Codex/tools/codex-utility-scripts/bin/codex-utils.mjs netlify-preflight --root . --site-id f1b17143-ef7d-48e1-a1e8-b8e7650e2288 --output dist --out .codex-utils/netlify.json
-pnpm --package=netlify-cli dlx netlify deploy --prod --no-build --dir dist --site f1b17143-ef7d-48e1-a1e8-b8e7650e2288
-```
-
-The initial release uses a verified local static build and explicit CLI deployment. Git pushes do not themselves publish the frontend. Commit and push changes to `master`, then deploy the checked artifact. Fix a bad release in source and deploy the correction.
+Push the tested changes to `master`. GitHub Actions checks and packages the release. Hetzner verifies and activates the approved artifact. Compare [the live revision](https://designs.drewwalsh.com/version.json) with the pushed commit and check [the site](https://designs.drewwalsh.com/). For recovery, use the publisher’s previous verified release or revert the change on `master` and verify the new release.
 
 After a release, open the gallery, a design inspector, a direct specimen deep link, and a comparison. Check `/catalogue.json`, a public source package, one font, and a Tigris reference image. Check a representative original and ZIP request at its direct Tigris URL. Verify actual browser behavior as well as HTTP responses; there is no backend health endpoint to probe.
 
@@ -71,6 +62,6 @@ The GitHub repository is public. Original material is MIT, with separate photo/f
 
 `scripts/build-packages.ts` uses an explicit file allowlist, checks asset bytes against manifests, includes local fonts/images and screenshots, preserves exact originals under `reference/`, and emits `.work/downloads/index.json` with size and SHA-256. Use `pnpm downloads:build` when publishing changed packages. It reuses verified local assets and restores missing ones from Tigris into `.work/download-assets/`. Publish only changed ZIPs to the public delivery bucket at `objects/<sha256>.zip`. Verify anonymous SHA-256 and length, then update `published-downloads.json` before running the frontend build. The reusable path-safe ZIP adapter also lives in codex-utility-scripts/node/zip-archive.mjs.
 
-`scripts/prepare-agent-pages.ts` adds readable static content to the same Vue mount points and emits robots.txt, sitemap.xml, llms.txt and llms-full.txt. Netlify file shadowing serves the generated inspector files before the SPA fallback. Preview specimens retain noindex because their fictional business copy should not appear as real businesses in search; inspector pages and all source/reference links remain crawlable. Missing download files return 404 rather than the gallery HTML.
+`scripts/prepare-agent-pages.ts` adds readable static content to the same Vue mount points and emits robots.txt, sitemap.xml, llms.txt and llms-full.txt. Serve the generated inspector files before the SPA fallback. Preview specimens retain noindex because their fictional business copy should not appear as real businesses in search; inspector pages and all source/reference links remain crawlable. Missing download files return 404 rather than the gallery HTML.
 
 After changing ZIP composition, run `pnpm downloads:build`, verify and publish the changed artifacts, run `pnpm build`, then enable `CHECK_LOCAL_ARCHIVES=1` for the archive integrity test. Build at least one extracted starter. After changing crawler pages, run the JavaScript-disabled tests. Verify the deployed ZIP MIME type, archive checksum, anonymous repository access and bot-user-agent responses.

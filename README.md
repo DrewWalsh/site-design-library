@@ -2,7 +2,7 @@
 
 100 distinct, working sample sites for choosing a visual direction and giving a coding model a concrete reference. Every design has a substantial main page, two supporting routes, an independent visual system, readable Vue source, tokens, a design brief, and captured references.
 
-**Live library:** https://drew-site-design-library.netlify.app  
+**Live library:** https://designs.drewwalsh.com
 **Source:** https://github.com/DrewWalsh/site-design-library (public, MIT licensed)
 
 The gallery supports search by industry, visitor goal, conversion action, site structure, and interaction type, alongside visual filters. Search phrases such as “appointment-based local business”, “storage”, or “one-page brochure” find relevant references. Filters persist in the URL. Grid/list views, side-by-side comparison, isolated desktop/phone/resizable previews, and an adaptation prompt help turn a reference into a new project. All brands and business data are fictional. Forms, bookings, bags, messages, and saved items operate locally; the examples have no business backend.
@@ -52,6 +52,6 @@ The [collection diversity review](docs/DIVERSITY_AUDIT.md) records the compositi
 
 ## Maintain
 
-Change the individual package, run the relevant browser tests, refresh its captures, review them, and mark it ready only when it is complete. The catalogue build rejects stale captures on ready designs. See [operations](docs/OPERATIONS.md) for captures, Tigris publishing, Netlify deployment, and the exact project identifiers.
+Change the individual package, run the relevant browser tests, refresh its captures, review them, and mark it ready only when it is complete. The catalogue build rejects stale captures on ready designs. See [operations](docs/OPERATIONS.md) for captures, Tigris publishing, verified Hetzner releases and production checks.
 
 The supplied design document is retained as [the product specification](docs/DESIGN.md). This implementation follows the clarified scope: all 100 are complete visual samples with representative interactions, rather than production business applications.

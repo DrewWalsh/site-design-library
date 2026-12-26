@@ -31,7 +31,7 @@ The pages demonstrate visual direction through realistic content and a small int
 
 Use the inspector’s **Download design ZIP** action, or read `/downloads/index.json` for filenames and checksums. Extract the archive, read `CODEX_PROMPT.md`, `DESIGN.md`, `AGENTS.md`, `assets.json` and `THIRD_PARTY.md`, and inspect `screenshots/`. The runnable source uses local asset copies; `reference/` preserves the exact published source and capture metadata.
 
-Run the extracted example with Node 24: `pnpm install`, then `pnpm dev`. Package installation needs npm-registry access. After installation, runtime fonts and images are local. `pnpm build` produces a static site; an SPA fallback for Netlify is included. Adapt the design into the user’s existing project rather than replacing its unrelated structure.
+Run the extracted example with Node 24: `pnpm install`, then `pnpm dev`. Package installation needs npm-registry access. After installation, runtime fonts and images are local. `pnpm build` produces a static site. On Hetzner, serve generated files before the SPA fallback. Adapt the design into the user’s existing project rather than replacing its unrelated structure.
 
 For browsing agents without JavaScript, the gallery, guide and every design inspector include complete static HTML. Start at `/llms.txt` or `/catalogue.json`; `/llms-full.txt` includes all briefs. The public repository, references and ZIPs require no login. Original material is MIT; retain third-party photo and font notices.
 

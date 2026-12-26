@@ -1,6 +1,6 @@
 # Commercial image references
 
-The expansion adds **19 WebP assets (5.35 MiB)**: twelve credited photographs and seven generated illustrations. The [machine-readable manifest](https://drew-site-design-library.netlify.app/art/commercial-manifest.json) records public URLs, dimensions, SHA-256 checksums, alt text, suggested crops and provenance. Files are hosted in the existing public Tigris bucket under `assets/commercial/`; filenames include a checksum prefix. All 19 public downloads were checked against their local bytes on 2026-10-26.
+The expansion adds **19 WebP assets (5.35 MiB)**: twelve credited photographs and seven generated illustrations. The [machine-readable manifest](https://designs.drewwalsh.com/art/commercial-manifest.json) records public URLs, dimensions, SHA-256 checksums, alt text, suggested crops and provenance. Files are hosted in the existing public Tigris bucket under `assets/commercial/`; filenames include a checksum prefix. All 19 public downloads were checked against their local bytes on 2026-10-26.
 
 ## Photographs
 
