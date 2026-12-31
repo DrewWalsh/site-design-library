@@ -33,7 +33,7 @@ pnpm capture
 Remove-Item Env:DESIGN_IDS
 ```
 
-Omit `DESIGN_IDS` to capture all 100. `PREVIEW_URL` can point to the production preview server instead of port 5173. Windows uses installed Edge by default; other platforms use Playwright Chromium. `BROWSER_CHANNEL` can override the channel. Four JPEGs per package are written locally and ignored by Git; provenance JSON is tracked.
+Omit `DESIGN_IDS` to capture all 112. `PREVIEW_URL` can point to the production preview server instead of port 5173. Windows uses installed Edge by default; other platforms use Playwright Chromium. `BROWSER_CHANNEL` can override the channel. Four JPEGs per package are written locally and ignored by Git; provenance JSON is tracked.
 
 Inspect the changed images and run the relevant tests. Once satisfactory, set the design's status to `ready`. Source hashes include the component, tokens, preview shell, routing/storage helper, and asset manifests; line endings are normalized. Shared changes invalidate every affected capture. A ready design with stale metadata fails the build.
 
@@ -58,7 +58,7 @@ See `ASSETS.md`, `COMMERCIAL_ASSETS.md`, `public/fonts/manifest.json`, `public/a
 
 ## Public references and ZIP builds
 
-The GitHub repository is public. Original material is MIT, with separate photo/font notices. `pnpm build` validates 100 metadata records, typechecks, builds Vite, omits hosted capture copies, checks published ZIP receipts, and writes static gallery, guide, inspector, and preview HTML plus crawler indexes. No SSR server or backend is needed.
+The GitHub repository is public. Original material is MIT, with separate photo/font notices. `pnpm build` validates 112 metadata records, typechecks, builds Vite, omits hosted capture copies, checks published ZIP receipts, and writes static gallery, guide, inspector, and preview HTML plus crawler indexes. No SSR server or backend is needed.
 
 `scripts/build-packages.ts` uses an explicit file allowlist, checks asset bytes against manifests, includes local fonts/images and screenshots, preserves exact originals under `reference/`, and emits `.work/downloads/index.json` with size and SHA-256. Use `pnpm downloads:build` when publishing changed packages. It reuses verified local assets and restores missing ones from Tigris into `.work/download-assets/`. Publish only changed ZIPs to the public delivery bucket at `objects/<sha256>.zip`. Verify anonymous SHA-256 and length, then update `published-downloads.json` before running the frontend build. The reusable path-safe ZIP adapter also lives in codex-utility-scripts/node/zip-archive.mjs.
 

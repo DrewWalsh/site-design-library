@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "id": "108",
+  "slug": "short-stack",
+  "name": "Short Stack",
+  "brand": "Dot’s Diner",
+  "family": "Cartoon & illustration",
+  "status": "needs-review",
+  "thesis": "Order breakfast straight from a laminated diner menu.",
+  "suitableFor": [
+    "Restaurant",
+    "Menu"
+  ],
+  "character": "Expressive",
+  "traits": {
+    "composition": "A checkerboard frames a double-page menu with an illustrated stack on the left and a ruled order pad on the right.",
+    "navigation": "Select a stack, customise its height and topping and add it to an itemised check. Remove individual plates to recalculate the total.",
+    "typography": "Libre Baskerville + DM Sans",
+    "density": "High",
+    "imagery": "Original interactive vector illustration",
+    "surface": "Red pinstripes, a heavy italic wordmark and melting golden syrup evoke a roadside counter.",
+    "motion": "Minimal"
+  },
+  "effort": "High",
+  "definingFeatures": [
+    "Use a centre fold",
+    "Syrup illustration",
+    "Ruled guest check"
+  ],
+  "adaptableChoices": [
+    "Fictional brand",
+    "Local catalogue and copy",
+    "Accent colours"
+  ],
+  "entryRoute": "/preview/108-short-stack/start",
+  "states": [
+    {
+      "key": "plate",
+      "route": "/preview/108-short-stack/plate",
+      "label": "Customise plate"
+    },
+    {
+      "key": "check",
+      "route": "/preview/108-short-stack/check",
+      "label": "Guest check"
+    }
+  ],
+  "referenceImages": [
+    {
+      "file": "/previews/108/desktop.jpg",
+      "url": "/previews/108/desktop.jpg",
+      "route": "/preview/108-short-stack/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c5690390acddfbae11dbc53a43cb26a6a97841a93fd7df2629a38e15ea4e95dc",
+      "sha256": "c058e52c6e9c3970471b50f44a0a2286e332cd6c98127a1a6d596e4ea50b1e8f",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/108/mobile.jpg",
+      "url": "/previews/108/mobile.jpg",
+      "route": "/preview/108-short-stack/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c5690390acddfbae11dbc53a43cb26a6a97841a93fd7df2629a38e15ea4e95dc",
+      "sha256": "515ac0e8d480b8f19af77092936dd8169c7e2d70e2546198f25c57f142a07531",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/108/detail.jpg",
+      "url": "/previews/108/detail.jpg",
+      "route": "/preview/108-short-stack/plate",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "plate",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c5690390acddfbae11dbc53a43cb26a6a97841a93fd7df2629a38e15ea4e95dc",
+      "sha256": "98271f1c783f84fc949eb28379bad58e61e374ecd490c347a3e90f86321e1e91",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/108/full-page.jpg",
+      "url": "/previews/108/full-page.jpg",
+      "route": "/preview/108-short-stack/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c5690390acddfbae11dbc53a43cb26a6a97841a93fd7df2629a38e15ea4e95dc",
+      "sha256": "cad461189ea16e7e4fd6e672982fcef604ac04a929dc32b006e51f2949d4c03d",
+      "fullPage": true
+    }
+  ],
+  "sourcePath": "src/designs/108-short-stack",
+  "neighbours": [
+    "101",
+    "103"
+  ],
+  "palette": {
+    "page": "#b7e6d9",
+    "surface": "#fff6df",
+    "ink": "#622319",
+    "accent": "#dc4130",
+    "pop": "#fbb633"
+  },
+  "fonts": [
+    "Libre Baskerville",
+    "DM Sans"
+  ],
+  "brief": "**Purpose.** Order breakfast straight from a laminated diner menu. Choose breakfast at Dot’s Diner.\n\n**Composition.** A checkerboard frames a double-page menu with an illustrated stack on the left and a ruled order pad on the right.\n\n**Illustration and type.** Red pinstripes, a heavy italic wordmark and melting golden syrup evoke a roadside counter. Use Libre Baskerville for the display voice and DM Sans for reading.\n\n**Interaction.** Select a stack, customise its height and topping and add it to an itemised check. Remove individual plates to recalculate the total.\n\n**Small screens.** Read the sign and illustration first. The menu folds underneath with prices still aligned at the edge.\n\n**Adaptation.** Use a centre fold. Preserve the relationship between syrup illustration and ruled guest check.",
+  "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+  "discovery": {
+    "industries": [
+      "Restaurant"
+    ],
+    "visitorGoals": [
+      "Choose breakfast"
+    ],
+    "conversionActions": [
+      "Build an order"
+    ],
+    "siteSize": "Menu",
+    "interactionTypes": [
+      "Customise plate",
+      "Guest check"
+    ],
+    "keywords": [
+      "Dot’s Diner",
+      "cartoony",
+      "colorful",
+      "colourful",
+      "cartoon",
+      "illustrated",
+      "mascot",
+      "Use a centre fold",
+      "Syrup illustration",
+      "Ruled guest check"
+    ]
+  },
+  "patterns": [
+    "Use a centre fold",
+    "Syrup illustration",
+    "Ruled guest check"
+  ]
+}

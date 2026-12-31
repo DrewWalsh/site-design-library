@@ -1,0 +1,64 @@
+{
+  "designId": "111",
+  "sourceRevision": "sha256:c6be1d92097ecebb74c0d48adc43212d81f6eee7fe6c19ffbc699f33bba4c6a0",
+  "capturedAt": "2026-12-31T23:40:47.670Z",
+  "browser": "159.0.4402.78",
+  "captures": [
+    {
+      "file": "/previews/111/desktop.jpg",
+      "url": "/previews/111/desktop.jpg",
+      "route": "/preview/111-moonlit-tales/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c6be1d92097ecebb74c0d48adc43212d81f6eee7fe6c19ffbc699f33bba4c6a0",
+      "sha256": "44ecccad0eab616b12e39bf923e1425e59005e2daf591e7afd8c5cce44e1d88a",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/111/mobile.jpg",
+      "url": "/previews/111/mobile.jpg",
+      "route": "/preview/111-moonlit-tales/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c6be1d92097ecebb74c0d48adc43212d81f6eee7fe6c19ffbc699f33bba4c6a0",
+      "sha256": "e472c63c34b9510cab2bd611b96937be73cf312fb818c99e70fc9514fcddd02d",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/111/detail.jpg",
+      "url": "/previews/111/detail.jpg",
+      "route": "/preview/111-moonlit-tales/read",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "read",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c6be1d92097ecebb74c0d48adc43212d81f6eee7fe6c19ffbc699f33bba4c6a0",
+      "sha256": "cdb1613deabacb865725fa35c7ab644ff565f87cd151a829069fe740efe87498",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/111/full-page.jpg",
+      "url": "/previews/111/full-page.jpg",
+      "route": "/preview/111-moonlit-tales/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c6be1d92097ecebb74c0d48adc43212d81f6eee7fe6c19ffbc699f33bba4c6a0",
+      "sha256": "5d39ebf38a31f1c61ddc7911e113d5eb57352b1d178b279bdf3e2e071463be47",
+      "fullPage": true
+    }
+  ]
+}

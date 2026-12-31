@@ -1,0 +1,64 @@
+{
+  "designId": "112",
+  "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+  "capturedAt": "2026-12-31T23:40:51.567Z",
+  "browser": "159.0.4402.78",
+  "captures": [
+    {
+      "file": "/previews/112/desktop.jpg",
+      "url": "/previews/112/desktop.jpg",
+      "route": "/preview/112-parrot-phrases/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+      "sha256": "f229bb1a390a631bf0f3e2a07d45a914eead4826606b840caad8d2ab236c9da9",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/112/mobile.jpg",
+      "url": "/previews/112/mobile.jpg",
+      "route": "/preview/112-parrot-phrases/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+      "sha256": "8dcaebcc8f7f7f6a05ddea0b5816ef74c0a46b2daf2577b99598d570ffda9b62",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/112/detail.jpg",
+      "url": "/previews/112/detail.jpg",
+      "route": "/preview/112-parrot-phrases/review",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "review",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+      "sha256": "119856f71868724926682c4e13ca69f4e24d5d19df164d4e1961f1e0c0b047df",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/112/full-page.jpg",
+      "url": "/previews/112/full-page.jpg",
+      "route": "/preview/112-parrot-phrases/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+      "sha256": "f229bb1a390a631bf0f3e2a07d45a914eead4826606b840caad8d2ab236c9da9",
+      "fullPage": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+.specimen {
+  --page: #fff5d5;
+  --surface: #ffe32d;
+  --ink: #18111d;
+  --accent: #ff564e;
+  --pop: #63ccfd;
+  --display: 'Bebas Neue', sans-serif;
+  --body: 'DM Sans', sans-serif;
+  --space: 8px;
+  --measure: 64ch;
+}

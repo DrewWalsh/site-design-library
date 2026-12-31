@@ -1,0 +1,11 @@
+.specimen {
+  --page: #24164d;
+  --surface: #392669;
+  --ink: #fff6dd;
+  --accent: #e8ff6a;
+  --pop: #f9a3fc;
+  --display: 'Space Grotesk', sans-serif;
+  --body: 'IBM Plex Mono', sans-serif;
+  --space: 8px;
+  --measure: 64ch;
+}

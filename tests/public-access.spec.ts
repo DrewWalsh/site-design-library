@@ -86,13 +86,14 @@ test('Gallery and specifications are readable without JavaScript', async ({ brow
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
   await page.goto('/');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('100');
-  await expect(page.locator('.g-agent-grid article')).toHaveCount(100);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText(String(catalogue.length));
+  await expect(page.locator('.g-agent-grid article')).toHaveCount(catalogue.length);
   for (const id of ['01', '59', '100']) {
     const d = catalogue.find((d) => d.id === id)!;
     await page.goto(`/designs/${d.id}-${d.slug}/`);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(d.name);
     await expect(page.getByRole('heading', { name: 'Design specification' })).toBeVisible();
+    if (!d.downloadUrl) throw new Error('Missing verified download for ' + id);
     await expect(page.getByRole('link', { name: 'Download design ZIP' })).toHaveAttribute(
       'href',
       d.downloadUrl,
@@ -142,7 +143,7 @@ test('Inspector starts a real ZIP download, and crawler indexes expose the whole
     expect(await response.text()).toContain(expected);
   }
   await page.goto('/');
-  await expect(page.locator('.g-card').last()).toContainText('Powers of Scale');
+  await expect(page.locator('.g-card').last()).toContainText(catalogue.at(-1)!.name);
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.getByRole('button', { name: /Avant-garde & experimental/ }).click();
   await expect(page.locator('.g-card')).toHaveCount(25);

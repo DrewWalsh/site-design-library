@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "id": "109",
+  "slug": "pond-patrol",
+  "name": "Pond Patrol",
+  "brand": "Pond Patrol",
+  "family": "Cartoon & illustration",
+  "status": "needs-review",
+  "thesis": "Turn a nature walk into an illustrated collecting sheet.",
+  "suitableFor": [
+    "Nature education",
+    "Field guide"
+  ],
+  "character": "Expressive",
+  "traits": {
+    "composition": "A ring-bound field sheet pairs a loose handwritten checklist with a grid of six animal stamps. Each tile doubles as a shortcut into the guide.",
+    "navigation": "Open a stamp to read its clue. Mark sightings, then revisit the collection to unmark or identify another creature.",
+    "typography": "Caveat + DM Sans",
+    "density": "High",
+    "imagery": "Original interactive vector illustration",
+    "surface": "Simple paper shapes, crooked smiles and broken outlines recall cut-paper craft.",
+    "motion": "Minimal"
+  },
+  "effort": "High",
+  "definingFeatures": [
+    "Make the animals the index",
+    "Stamp grid",
+    "Handwritten clues"
+  ],
+  "adaptableChoices": [
+    "Fictional brand",
+    "Local catalogue and copy",
+    "Accent colours"
+  ],
+  "entryRoute": "/preview/109-pond-patrol/start",
+  "states": [
+    {
+      "key": "guide",
+      "route": "/preview/109-pond-patrol/guide",
+      "label": "Field notes"
+    },
+    {
+      "key": "book",
+      "route": "/preview/109-pond-patrol/book",
+      "label": "Sighting book"
+    }
+  ],
+  "referenceImages": [
+    {
+      "file": "/previews/109/desktop.jpg",
+      "url": "/previews/109/desktop.jpg",
+      "route": "/preview/109-pond-patrol/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:397c8df7e611748be90d6c5e7f155ce3efd255ad002f202f2344d28382bfafbe",
+      "sha256": "a586c5e5fa549a0fcd28384c537874b3741e52946de58a9060c62ef2dcc743e2",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/109/mobile.jpg",
+      "url": "/previews/109/mobile.jpg",
+      "route": "/preview/109-pond-patrol/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:397c8df7e611748be90d6c5e7f155ce3efd255ad002f202f2344d28382bfafbe",
+      "sha256": "93481d0fa5e44f4d136844e4fc549011d5338ac4c4a3009b1c64444848267acf",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/109/detail.jpg",
+      "url": "/previews/109/detail.jpg",
+      "route": "/preview/109-pond-patrol/guide",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "guide",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:397c8df7e611748be90d6c5e7f155ce3efd255ad002f202f2344d28382bfafbe",
+      "sha256": "19419dfab0e1dff02b6ebee22fe552498f67e67505118974d93d6484969cc0e3",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/109/full-page.jpg",
+      "url": "/previews/109/full-page.jpg",
+      "route": "/preview/109-pond-patrol/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:397c8df7e611748be90d6c5e7f155ce3efd255ad002f202f2344d28382bfafbe",
+      "sha256": "4ec04a85dec9b4482a6d6106b10239f3888812df366fb158d986babb486f1ed5",
+      "fullPage": true
+    }
+  ],
+  "sourcePath": "src/designs/109-pond-patrol",
+  "neighbours": [
+    "104",
+    "102"
+  ],
+  "palette": {
+    "page": "#eaf5be",
+    "surface": "#fffde7",
+    "ink": "#153f35",
+    "accent": "#9fe1e6",
+    "pop": "#ffa967"
+  },
+  "fonts": [
+    "Caveat",
+    "DM Sans"
+  ],
+  "brief": "**Purpose.** Turn a nature walk into an illustrated collecting sheet. Identify pond life at Pond Patrol.\n\n**Composition.** A ring-bound field sheet pairs a loose handwritten checklist with a grid of six animal stamps. Each tile doubles as a shortcut into the guide.\n\n**Illustration and type.** Simple paper shapes, crooked smiles and broken outlines recall cut-paper craft. Use Caveat for the display voice and DM Sans for reading.\n\n**Interaction.** Open a stamp to read its clue. Mark sightings, then revisit the collection to unmark or identify another creature.\n\n**Small screens.** Use two stamp columns and move the book rings to the top of the sheet.\n\n**Adaptation.** Make the animals the index. Preserve the relationship between stamp grid and handwritten clues.",
+  "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+  "discovery": {
+    "industries": [
+      "Nature education"
+    ],
+    "visitorGoals": [
+      "Identify pond life"
+    ],
+    "conversionActions": [
+      "Log a sighting"
+    ],
+    "siteSize": "Field guide",
+    "interactionTypes": [
+      "Field notes",
+      "Sighting book"
+    ],
+    "keywords": [
+      "Pond Patrol",
+      "cartoony",
+      "colorful",
+      "colourful",
+      "cartoon",
+      "illustrated",
+      "mascot",
+      "Make the animals the index",
+      "Stamp grid",
+      "Handwritten clues"
+    ]
+  },
+  "patterns": [
+    "Make the animals the index",
+    "Stamp grid",
+    "Handwritten clues"
+  ]
+}

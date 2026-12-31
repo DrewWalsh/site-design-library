@@ -1,3 +1,4 @@
+import catalogue from '../catalogue.json' with { type: 'json' };
 import { test, expect } from '@playwright/test';
 
 test('Conversation guide recommendations follow the answers and direct browse choice', async ({
@@ -46,7 +47,7 @@ test('Business discovery finds industries, combined needs and shareable facets',
   await expect(page.locator('.g-card')).toHaveCount(1);
   await expect(page.getByLabel('Industry', { exact: true })).toHaveValue('Accountant');
   await page.getByRole('button', { name: 'Reset', exact: true }).click();
-  await expect(page.locator('.g-card')).toHaveCount(100);
+  await expect(page.locator('.g-card')).toHaveCount(catalogue.length);
 });
 
 test('Staff booking resets unavailable selections and vehicle estimate follows vehicle type', async ({

@@ -1,0 +1,64 @@
+{
+  "designId": "103",
+  "sourceRevision": "sha256:ed2870f10cc02d60ba9c4a527dbe432dc5928a3231b84c9f0414863fe543ee5e",
+  "capturedAt": "2026-12-31T23:34:38.503Z",
+  "browser": "159.0.4402.78",
+  "captures": [
+    {
+      "file": "/previews/103/desktop.jpg",
+      "url": "/previews/103/desktop.jpg",
+      "route": "/preview/103-doodle-parlour/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:ed2870f10cc02d60ba9c4a527dbe432dc5928a3231b84c9f0414863fe543ee5e",
+      "sha256": "526f114fcad4abb52b50713ca50bac808d73426006196d758567b5fbb5716f9b",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/103/mobile.jpg",
+      "url": "/previews/103/mobile.jpg",
+      "route": "/preview/103-doodle-parlour/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:ed2870f10cc02d60ba9c4a527dbe432dc5928a3231b84c9f0414863fe543ee5e",
+      "sha256": "71a6a819ec4bbbd0e0def085a3ccb455565d5bca098d53e92ee328fa5f061e44",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/103/detail.jpg",
+      "url": "/previews/103/detail.jpg",
+      "route": "/preview/103-doodle-parlour/book",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "book",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:ed2870f10cc02d60ba9c4a527dbe432dc5928a3231b84c9f0414863fe543ee5e",
+      "sha256": "421088612550e1b955e79873cdae225cdcfc32d9b310c788e0d2d18911ad18a8",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/103/full-page.jpg",
+      "url": "/previews/103/full-page.jpg",
+      "route": "/preview/103-doodle-parlour/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:ed2870f10cc02d60ba9c4a527dbe432dc5928a3231b84c9f0414863fe543ee5e",
+      "sha256": "9c4e5dbbc90cecc94d2d5a1150f39208c644891a7b345c15cbe98f4ac883d231",
+      "fullPage": true
+    }
+  ]
+}

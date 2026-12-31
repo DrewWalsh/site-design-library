@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "id": "106",
+  "slug": "snail-post",
+  "name": "Snail Post",
+  "brand": "Slow Post",
+  "family": "Cartoon & illustration",
+  "status": "needs-review",
+  "thesis": "Turn a short note into a piece of seaside post.",
+  "suitableFor": [
+    "Stationery",
+    "Creative tool"
+  ],
+  "character": "Expressive",
+  "traits": {
+    "composition": "A tilted, striped postcard lies across a mint cutting mat. The left half carries an illustrated stamp and the right half is ruled for writing.",
+    "navigation": "Write a message and change the shell ink. Proof the card before filing a copy. Reopen a saved note to customise it.",
+    "typography": "Caveat + DM Sans",
+    "density": "Medium",
+    "imagery": "Original interactive vector illustration",
+    "surface": "Hand lettering, air mail stripes and a spiral shell do the work of a stationery brand.",
+    "motion": "Minimal"
+  },
+  "effort": "High",
+  "definingFeatures": [
+    "Keep the letter itself editable",
+    "Air mail border",
+    "Handwritten address"
+  ],
+  "adaptableChoices": [
+    "Fictional brand",
+    "Local catalogue and copy",
+    "Accent colours"
+  ],
+  "entryRoute": "/preview/106-snail-post/start",
+  "states": [
+    {
+      "key": "proof",
+      "route": "/preview/106-snail-post/proof",
+      "label": "Print preview"
+    },
+    {
+      "key": "drawer",
+      "route": "/preview/106-snail-post/drawer",
+      "label": "Draft drawer"
+    }
+  ],
+  "referenceImages": [
+    {
+      "file": "/previews/106/desktop.jpg",
+      "url": "/previews/106/desktop.jpg",
+      "route": "/preview/106-snail-post/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+      "sha256": "ef749a644f86ce4aaa5e9adc393bf6710e84cb5390ec92729a107930b709c83e",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/106/mobile.jpg",
+      "url": "/previews/106/mobile.jpg",
+      "route": "/preview/106-snail-post/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+      "sha256": "e71d31f0b3fc1f52fae39d3c1f29ebb311aafbcaebd9f7c4b66baced7ae68910",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/106/detail.jpg",
+      "url": "/previews/106/detail.jpg",
+      "route": "/preview/106-snail-post/proof",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "proof",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+      "sha256": "f33875d321f1b16017b29c8d92806d4387e45ba09caa24bec968a373b429dc22",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/106/full-page.jpg",
+      "url": "/previews/106/full-page.jpg",
+      "route": "/preview/106-snail-post/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+      "sha256": "280597df658088674629bae70467dc73b2aa40b75b85ed616db7956581c824a2",
+      "fullPage": true
+    }
+  ],
+  "sourcePath": "src/designs/106-snail-post",
+  "neighbours": [
+    "103",
+    "111"
+  ],
+  "palette": {
+    "page": "#9cdaca",
+    "surface": "#fffbe5",
+    "ink": "#213e61",
+    "accent": "#e74739",
+    "pop": "#f9c667"
+  },
+  "fonts": [
+    "Caveat",
+    "DM Sans"
+  ],
+  "brief": "**Purpose.** Turn a short note into a piece of seaside post. Write a postcard at Slow Post.\n\n**Composition.** A tilted, striped postcard lies across a mint cutting mat. The left half carries an illustrated stamp and the right half is ruled for writing.\n\n**Illustration and type.** Hand lettering, air mail stripes and a spiral shell do the work of a stationery brand. Use Caveat for the display voice and DM Sans for reading.\n\n**Interaction.** Write a message and change the shell ink. Proof the card before filing a copy. Reopen a saved note to customise it.\n\n**Small screens.** Unfold the postcard vertically. Keep writing lines large and all three inks labelled.\n\n**Adaptation.** Keep the letter itself editable. Preserve the relationship between air mail border and handwritten address.",
+  "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+  "discovery": {
+    "industries": [
+      "Stationery"
+    ],
+    "visitorGoals": [
+      "Write a postcard"
+    ],
+    "conversionActions": [
+      "Save a draft"
+    ],
+    "siteSize": "Creative tool",
+    "interactionTypes": [
+      "Print preview",
+      "Draft drawer"
+    ],
+    "keywords": [
+      "Slow Post",
+      "cartoony",
+      "colorful",
+      "colourful",
+      "cartoon",
+      "illustrated",
+      "mascot",
+      "Keep the letter itself editable",
+      "Air mail border",
+      "Handwritten address"
+    ]
+  },
+  "patterns": [
+    "Keep the letter itself editable",
+    "Air mail border",
+    "Handwritten address"
+  ]
+}

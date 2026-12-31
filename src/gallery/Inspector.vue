@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import LiveThumbnail from './LiveThumbnail.vue';
 import { ref, computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { designs, makePrompt, repository, thumbnail, downloadUrl } from './data';
@@ -79,13 +80,21 @@ async function copy() {
         <p>{{ d.thesis }}</p>
       </div>
       <div class="g-download-actions">
-        <a class="g-button dark" :href="downloadUrl(d)" download @click="download"
+        <a
+          v-if="d.downloadUrl"
+          class="g-button dark"
+          :href="downloadUrl(d)"
+          download
+          @click="download"
           >Download design ZIP ↓</a
         >
         <a class="g-button" :href="d.entryRoute" target="_blank" rel="noopener"
           >Open live specimen ↗</a
         >
-        <p>Specs, source, assets, screenshots &amp; a Codex prompt. Free to adapt.</p>
+        <p v-if="d.downloadUrl">
+          Specs, source, assets, screenshots &amp; a Codex prompt. Free to adapt.
+        </p>
+        <p v-else>Live example, design brief and editable Vue source.</p>
       </div>
     </div>
     <div class="g-detail-meta">
@@ -115,10 +124,14 @@ async function copy() {
             width="1440"
             height="1000"
           />
-          <div v-else class="g-empty">
-            <p>Working specimen available. Reference capture pending.</p>
-            <button class="g-button" @click="tab = 'Live preview'">Explore the specimen</button>
-          </div>
+          <button
+            v-else
+            class="g-live-sample"
+            aria-label="Explore the specimen"
+            @click="tab = 'Live preview'"
+          >
+            <LiveThumbnail :url="d.entryRoute" />
+          </button>
           <section class="g-brief-section" v-for="section in sections" :key="section.title">
             <h2>{{ section.title }}</h2>
             <p>{{ section.text }}</p>
@@ -190,7 +203,9 @@ async function copy() {
           </div>
           <hr />
           <p class="g-label">SOURCE PACKAGE</p>
-          <a :href="downloadUrl(d)" download @click="download">Download the complete ZIP ↓</a>
+          <a v-if="d.downloadUrl" :href="downloadUrl(d)" download @click="download"
+            >Download the complete ZIP ↓</a
+          >
           <a
             :href="'/references/' + d.id + '-' + d.slug + '/DESIGN.md'"
             target="_blank"
@@ -241,10 +256,10 @@ async function copy() {
         <p class="g-kicker">FROM REFERENCE TO PROJECT</p>
         <h2>Give your coding model<br />a useful starting point.</h2>
         <p>
-          The prompt points to the actual brief, tokens, source, and reference images. Adapt the
+          The prompt points to the actual brief, tokens, source, and live example. Adapt the
           principles to your project’s content and framework.
         </p>
-        <p>
+        <p v-if="d.downloadUrl">
           <a :href="downloadUrl(d)" download @click="download"
             >Download this reference as a ZIP ↓</a
           >

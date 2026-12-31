@@ -18,8 +18,13 @@ fs.writeFileSync(
 );
 let count = 0;
 for (const design of catalogue)
-  for (const ref of design.referenceImages) {
-    if (!ref.url.startsWith('https://drew-site-design-library.t3.tigrisfiles.io/references/'))
+  for (const ref of design.status === 'ready'
+    ? design.referenceImages
+    : JSON.parse(fs.readFileSync(design.sourcePath + '/design.json', 'utf8')).referenceImages) {
+    if (
+      design.status === 'ready' &&
+      !ref.url.startsWith('https://drew-site-design-library.t3.tigrisfiles.io/references/')
+    )
       continue;
     const file = localReference(ref.file).replace(/^public\//, 'dist/');
     if (fs.existsSync(file)) {

@@ -1,0 +1,11 @@
+.specimen {
+  --page: #17352e;
+  --surface: #fff4cc;
+  --ink: #122e28;
+  --accent: #ffd457;
+  --pop: #92eda6;
+  --display: 'Press Start 2P', sans-serif;
+  --body: 'IBM Plex Mono', sans-serif;
+  --space: 8px;
+  --measure: 64ch;
+}

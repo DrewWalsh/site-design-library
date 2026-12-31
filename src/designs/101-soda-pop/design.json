@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "id": "101",
+  "slug": "soda-pop",
+  "name": "Soda Pop",
+  "brand": "Zing!",
+  "family": "Cartoon & illustration",
+  "status": "needs-review",
+  "thesis": "Make a drink feel fizzy before the first sip.",
+  "suitableFor": [
+    "Beverages",
+    "Shop"
+  ],
+  "character": "Expressive",
+  "traits": {
+    "composition": "Oversize slanted lettering faces a tilted can with dancing fruit. A dark ticker divides the billboard from the tasting counter.",
+    "navigation": "Taste three flavours, change the label and pack any mix of six. The bag keeps the counts until emptied.",
+    "typography": "Archivo Black + DM Sans",
+    "density": "Medium",
+    "imagery": "Original interactive vector illustration",
+    "surface": "Black keylines and a hard plum shadow pin the citrus cutouts to the yellow ground.",
+    "motion": "Minimal"
+  },
+  "effort": "High",
+  "definingFeatures": [
+    "Keep the can at poster scale",
+    "Flavour labels",
+    "Six visible packing slots"
+  ],
+  "adaptableChoices": [
+    "Fictional brand",
+    "Local catalogue and copy",
+    "Accent colours"
+  ],
+  "entryRoute": "/preview/101-soda-pop/start",
+  "states": [
+    {
+      "key": "mix",
+      "route": "/preview/101-soda-pop/mix",
+      "label": "Case builder"
+    },
+    {
+      "key": "bag",
+      "route": "/preview/101-soda-pop/bag",
+      "label": "Your bag"
+    }
+  ],
+  "referenceImages": [
+    {
+      "file": "/previews/101/desktop.jpg",
+      "url": "/previews/101/desktop.jpg",
+      "route": "/preview/101-soda-pop/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:ca35f7721fc1c5ed370968023317187dcd00fb8d10a307f1a5d444e09a9fdafb",
+      "sha256": "856bcee40360efab747be79ff9906256f16dfad61b74283f713b5ba8369cf238",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/101/mobile.jpg",
+      "url": "/previews/101/mobile.jpg",
+      "route": "/preview/101-soda-pop/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:ca35f7721fc1c5ed370968023317187dcd00fb8d10a307f1a5d444e09a9fdafb",
+      "sha256": "e92ad5b90845b9543246f804f01c735f89bdb5ba83a09080da0e1f90e2eee7f4",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/101/detail.jpg",
+      "url": "/previews/101/detail.jpg",
+      "route": "/preview/101-soda-pop/mix",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "mix",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:ca35f7721fc1c5ed370968023317187dcd00fb8d10a307f1a5d444e09a9fdafb",
+      "sha256": "1bea5e8f645aa81db2b601bd09724ecfeddd7902ff552797da56c4cba06a2d37",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/101/full-page.jpg",
+      "url": "/previews/101/full-page.jpg",
+      "route": "/preview/101-soda-pop/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:ca35f7721fc1c5ed370968023317187dcd00fb8d10a307f1a5d444e09a9fdafb",
+      "sha256": "c20df1c867e2b7bafef4653ad12bdc3fe791928a6a85b91544d714bc37ad2e6b",
+      "fullPage": true
+    }
+  ],
+  "sourcePath": "src/designs/101-soda-pop",
+  "neighbours": [
+    "108",
+    "110"
+  ],
+  "palette": {
+    "page": "#ffdb39",
+    "surface": "#fff9df",
+    "ink": "#25142a",
+    "accent": "#ff6944",
+    "pop": "#b0e783"
+  },
+  "fonts": [
+    "Archivo Black",
+    "DM Sans"
+  ],
+  "brief": "**Purpose.** Make a drink feel fizzy before the first sip. Explore flavours at Zing!.\n\n**Composition.** Oversize slanted lettering faces a tilted can with dancing fruit. A dark ticker divides the billboard from the tasting counter.\n\n**Illustration and type.** Black keylines and a hard plum shadow pin the citrus cutouts to the yellow ground. Use Archivo Black for the display voice and DM Sans for reading.\n\n**Interaction.** Taste three flavours, change the label and pack any mix of six. The bag keeps the counts until emptied.\n\n**Small screens.** Stack the can below the short headline and wrap the tasting tabs.\n\n**Adaptation.** Keep the can at poster scale. Preserve the relationship between flavour labels and six visible packing slots.",
+  "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+  "discovery": {
+    "industries": [
+      "Beverages"
+    ],
+    "visitorGoals": [
+      "Explore flavours"
+    ],
+    "conversionActions": [
+      "Build a case"
+    ],
+    "siteSize": "Shop",
+    "interactionTypes": [
+      "Case builder",
+      "Your bag"
+    ],
+    "keywords": [
+      "Zing!",
+      "cartoony",
+      "colorful",
+      "colourful",
+      "cartoon",
+      "illustrated",
+      "mascot",
+      "Keep the can at poster scale",
+      "Flavour labels",
+      "Six visible packing slots"
+    ]
+  },
+  "patterns": [
+    "Keep the can at poster scale",
+    "Flavour labels",
+    "Six visible packing slots"
+  ]
+}

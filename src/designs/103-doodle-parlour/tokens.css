@@ -1,0 +1,11 @@
+.specimen {
+  --page: #ffbad4;
+  --surface: #fff8e6;
+  --ink: #532039;
+  --accent: #a0ddfe;
+  --pop: #ff774f;
+  --display: 'Libre Baskerville', sans-serif;
+  --body: 'DM Sans', sans-serif;
+  --space: 8px;
+  --measure: 64ch;
+}

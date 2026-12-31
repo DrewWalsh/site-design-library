@@ -1,0 +1,11 @@
+.specimen {
+  --page: #052044;
+  --surface: #113764;
+  --ink: #e5ffff;
+  --accent: #60f5eb;
+  --pop: #fe97d8;
+  --display: 'Space Grotesk', sans-serif;
+  --body: 'DM Sans', sans-serif;
+  --space: 8px;
+  --measure: 64ch;
+}

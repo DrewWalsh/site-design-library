@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "id": "105",
+  "slug": "panel-panic",
+  "name": "Panel Panic",
+  "brand": "Panel Panic!",
+  "family": "Cartoon & illustration",
+  "status": "needs-review",
+  "thesis": "Make a festival programme read like a superhero strip.",
+  "suitableFor": [
+    "Festivals",
+    "Event site"
+  ],
+  "character": "Expressive",
+  "traits": {
+    "composition": "A shouting masthead tops an asymmetric grid. A towering robot panel shares a gutter with short event strips and a tear-off schedule.",
+    "navigation": "Open a session to see its artist and room. Star workshops and remove them from a personal running order.",
+    "typography": "Bebas Neue + DM Sans",
+    "density": "High",
+    "imagery": "Original interactive vector illustration",
+    "surface": "Halftone red dots, slanting impact lines and heavy black rules give each panel a different volume.",
+    "motion": "Minimal"
+  },
+  "effort": "High",
+  "definingFeatures": [
+    "Frame the headliner in ink",
+    "Halftone action panel",
+    "Chronological strips"
+  ],
+  "adaptableChoices": [
+    "Fictional brand",
+    "Local catalogue and copy",
+    "Accent colours"
+  ],
+  "entryRoute": "/preview/105-panel-panic/start",
+  "states": [
+    {
+      "key": "show",
+      "route": "/preview/105-panel-panic/show",
+      "label": "Session details"
+    },
+    {
+      "key": "plan",
+      "route": "/preview/105-panel-panic/plan",
+      "label": "My line-up"
+    }
+  ],
+  "referenceImages": [
+    {
+      "file": "/previews/105/desktop.jpg",
+      "url": "/previews/105/desktop.jpg",
+      "route": "/preview/105-panel-panic/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c4d4463d8b67ef87dc9f0b6b7d83dc7fac2d19f5bf71a711b6c19070240f4a64",
+      "sha256": "d554baeac293fc9249ff2cd8595075ce492ff3355cc78ac865c6ed0e6922b3bd",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/105/mobile.jpg",
+      "url": "/previews/105/mobile.jpg",
+      "route": "/preview/105-panel-panic/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c4d4463d8b67ef87dc9f0b6b7d83dc7fac2d19f5bf71a711b6c19070240f4a64",
+      "sha256": "237e6c22a1bd6a68ee411e9b4e7e9b1963d988d70375010ae9356f5d40046422",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/105/detail.jpg",
+      "url": "/previews/105/detail.jpg",
+      "route": "/preview/105-panel-panic/show",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "show",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c4d4463d8b67ef87dc9f0b6b7d83dc7fac2d19f5bf71a711b6c19070240f4a64",
+      "sha256": "1507eaf8a7b01a3a559cc07b005b8cb4bf4b8487617f7cc9015d607ad0f2ba60",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/105/full-page.jpg",
+      "url": "/previews/105/full-page.jpg",
+      "route": "/preview/105-panel-panic/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:c4d4463d8b67ef87dc9f0b6b7d83dc7fac2d19f5bf71a711b6c19070240f4a64",
+      "sha256": "9fdb37aa60c4511d4034b72444935973fc4411c4d1eff705bc8ab126a3ac4351",
+      "fullPage": true
+    }
+  ],
+  "sourcePath": "src/designs/105-panel-panic",
+  "neighbours": [
+    "104",
+    "110"
+  ],
+  "palette": {
+    "page": "#fff5d5",
+    "surface": "#ffe32d",
+    "ink": "#18111d",
+    "accent": "#ff564e",
+    "pop": "#63ccfd"
+  },
+  "fonts": [
+    "Bebas Neue",
+    "DM Sans"
+  ],
+  "brief": "**Purpose.** Make a festival programme read like a superhero strip. Explore the programme at Panel Panic!.\n\n**Composition.** A shouting masthead tops an asymmetric grid. A towering robot panel shares a gutter with short event strips and a tear-off schedule.\n\n**Illustration and type.** Halftone red dots, slanting impact lines and heavy black rules give each panel a different volume. Use Bebas Neue for the display voice and DM Sans for reading.\n\n**Interaction.** Open a session to see its artist and room. Star workshops and remove them from a personal running order.\n\n**Small screens.** Stack the robot over the time strips and keep the times in their own column.\n\n**Adaptation.** Frame the headliner in ink. Preserve the relationship between halftone action panel and chronological strips.",
+  "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+  "discovery": {
+    "industries": [
+      "Festivals"
+    ],
+    "visitorGoals": [
+      "Explore the programme"
+    ],
+    "conversionActions": [
+      "Save a session"
+    ],
+    "siteSize": "Event site",
+    "interactionTypes": [
+      "Session details",
+      "My line-up"
+    ],
+    "keywords": [
+      "Panel Panic!",
+      "cartoony",
+      "colorful",
+      "colourful",
+      "cartoon",
+      "illustrated",
+      "mascot",
+      "Frame the headliner in ink",
+      "Halftone action panel",
+      "Chronological strips"
+    ]
+  },
+  "patterns": [
+    "Frame the headliner in ink",
+    "Halftone action panel",
+    "Chronological strips"
+  ]
+}

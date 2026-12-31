@@ -1,0 +1,64 @@
+{
+  "designId": "104",
+  "sourceRevision": "sha256:545700c9d4660fd4fefbe7b22f9e13ec3f4b4bb88088b392505b18f6563bcea5",
+  "capturedAt": "2026-12-31T23:34:41.469Z",
+  "browser": "159.0.4402.78",
+  "captures": [
+    {
+      "file": "/previews/104/desktop.jpg",
+      "url": "/previews/104/desktop.jpg",
+      "route": "/preview/104-pixel-peaks/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:545700c9d4660fd4fefbe7b22f9e13ec3f4b4bb88088b392505b18f6563bcea5",
+      "sha256": "203b119e6268601ff7f8b212497812c886adf15870b91ae0170f49ec05f0be14",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/104/mobile.jpg",
+      "url": "/previews/104/mobile.jpg",
+      "route": "/preview/104-pixel-peaks/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:545700c9d4660fd4fefbe7b22f9e13ec3f4b4bb88088b392505b18f6563bcea5",
+      "sha256": "62dba974c630971177c1a75c6d4965609adc249328fdd35586e7ad4c84ec23d7",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/104/detail.jpg",
+      "url": "/previews/104/detail.jpg",
+      "route": "/preview/104-pixel-peaks/trail",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "trail",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:545700c9d4660fd4fefbe7b22f9e13ec3f4b4bb88088b392505b18f6563bcea5",
+      "sha256": "55fdce8444239b203e3ed20092ef62d38e27b292502265d53b1adee380c24192",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/104/full-page.jpg",
+      "url": "/previews/104/full-page.jpg",
+      "route": "/preview/104-pixel-peaks/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:545700c9d4660fd4fefbe7b22f9e13ec3f4b4bb88088b392505b18f6563bcea5",
+      "sha256": "594c1856be59e3ce05a7eb2d052023b4157d6ce6229ab64307900261897a34d5",
+      "fullPage": true
+    }
+  ]
+}

@@ -41,7 +41,7 @@ const catalogue = directories.map((dir) => {
     if (!record[key]) throw new Error(`${dir}: missing ${key}`);
   }
   if (
-    !/^(?:0[1-9]|[1-9]\d|100)$/.test(record.id) ||
+    !/^(?:0[1-9]|[1-9]\d{1,2})$/.test(record.id) ||
     !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(record.slug) ||
     dir !== `${record.id}-${record.slug}`
   )
@@ -146,9 +146,18 @@ const catalogue = directories.map((dir) => {
       throw new Error(dir + ': missing or stale verified Tigris download');
     record.downloadUrl = download.url;
   }
+  // A clean checkout has no local JPEGs. Use live previews until Tigris verification.
+  if (!prepareDownloads && record.status !== 'ready' && process.env.VITE_LOCAL_REFERENCES !== '1')
+    record.referenceImages = record.referenceImages.filter((ref: { url: string }) =>
+      ref.url.startsWith('https://'),
+    );
   return record;
 });
-if (catalogue.length !== 100) throw new Error(`Expected 100 designs; found ${catalogue.length}`);
+for (const [index, record] of catalogue.entries()) {
+  if (record.id !== String(index + 1).padStart(2, '0'))
+    throw new Error('Missing design before ' + record.id);
+}
+if (catalogue.length < 112) throw new Error('Incomplete design collection');
 for (const design of catalogue)
   for (const id of design.neighbours)
     if (!ids.has(id) || id === design.id) throw new Error(`${design.id}: invalid neighbour ${id}`);

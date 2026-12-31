@@ -15892,5 +15892,1205 @@
     "brief": "**Idea.** Changing scale should change the question, not only the magnification.\n\n**Composition.** The opening is an extreme close-up of woven fibre with a floating scale ladder. A physical ruler, circular zoom controls and a small specimen caption are attached to the scene. Changing scale replaces the whole visual field and the question it supports.\n\n**Navigation and complete example.** Move through fibre, cloth, garment, workshop and town in an original illustrated material journey. Each zoom changes the content and units, and the complete account links all five scales.\n\n**Responsive and inclusive behaviour.** The phone keeps a compact scale ladder over the artwork, a separate ruler and large zoom controls. The caption stays low in the scene rather than becoming an opening hero. Native buttons, visible focus, a direct return path and reduced-motion support preserve access to the same content.\n\n**Adaptation.** Give each scale a different level of explanation. Preserve a stable material identity across transitions and provide a complete linear account. Retain the relationship between navigation and content. Do not reduce the reference to a generic hero followed by interchangeable cards.\n\n**Research.** [Neal Agarwal — The Deep Sea](https://neal.fun/deep-sea/); [Rafaël Rozendaal — Internet works](https://www.newrafael.com/internet?filter=website). These are conceptual precedents, not copied artwork, source code, branding or text. All diagrams and sample writing in this specimen are original, fictional material.",
     "scope": "Complete visual reference with deterministic local interactions and fictional content; no production backend.",
     "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/ceb8cf47ca70f62246edc011e6f2d0d4cab44827834c51f502fe446f03030c7c.zip"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "101",
+    "slug": "soda-pop",
+    "name": "Soda Pop",
+    "brand": "Zing!",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Make a drink feel fizzy before the first sip.",
+    "suitableFor": [
+      "Beverages",
+      "Shop"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "Oversize slanted lettering faces a tilted can with dancing fruit. A dark ticker divides the billboard from the tasting counter.",
+      "navigation": "Taste three flavours, change the label and pack any mix of six. The bag keeps the counts until emptied.",
+      "typography": "Archivo Black + DM Sans",
+      "density": "Medium",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Black keylines and a hard plum shadow pin the citrus cutouts to the yellow ground.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Keep the can at poster scale",
+      "Flavour labels",
+      "Six visible packing slots"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/101-soda-pop/start",
+    "states": [
+      {
+        "key": "mix",
+        "route": "/preview/101-soda-pop/mix",
+        "label": "Case builder"
+      },
+      {
+        "key": "bag",
+        "route": "/preview/101-soda-pop/bag",
+        "label": "Your bag"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/101-soda-pop",
+    "neighbours": [
+      "108",
+      "110"
+    ],
+    "palette": {
+      "page": "#ffdb39",
+      "surface": "#fff9df",
+      "ink": "#25142a",
+      "accent": "#ff6944",
+      "pop": "#b0e783"
+    },
+    "fonts": [
+      "Archivo Black",
+      "DM Sans"
+    ],
+    "brief": "**Purpose.** Make a drink feel fizzy before the first sip. Explore flavours at Zing!.\n\n**Composition.** Oversize slanted lettering faces a tilted can with dancing fruit. A dark ticker divides the billboard from the tasting counter.\n\n**Illustration and type.** Black keylines and a hard plum shadow pin the citrus cutouts to the yellow ground. Use Archivo Black for the display voice and DM Sans for reading.\n\n**Interaction.** Taste three flavours, change the label and pack any mix of six. The bag keeps the counts until emptied.\n\n**Small screens.** Stack the can below the short headline and wrap the tasting tabs.\n\n**Adaptation.** Keep the can at poster scale. Preserve the relationship between flavour labels and six visible packing slots.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Beverages"
+      ],
+      "visitorGoals": [
+        "Explore flavours"
+      ],
+      "conversionActions": [
+        "Build a case"
+      ],
+      "siteSize": "Shop",
+      "interactionTypes": [
+        "Case builder",
+        "Your bag"
+      ],
+      "keywords": [
+        "Zing!",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Keep the can at poster scale",
+        "Flavour labels",
+        "Six visible packing slots"
+      ]
+    },
+    "patterns": [
+      "Keep the can at poster scale",
+      "Flavour labels",
+      "Six visible packing slots"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "102",
+    "slug": "drift-tank",
+    "name": "Drift Tank",
+    "brand": "Drift Aquarium",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Turn a depth gauge into a guide through an imaginary ocean.",
+    "suitableFor": [
+      "Aquarium",
+      "Exhibition"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A vertical sounding line flanks a full-width tank. Floating jellyfish surround a field label, with a specimen index below the water.",
+      "navigation": "Change depth to reveal a new species. Inspect its feeding habits and pin it to a persistent dive log.",
+      "typography": "Space Grotesk + DM Sans",
+      "density": "Medium",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Luminous translucent bells and curling ribbons sit in shafts of turquoise light.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Draw the depth scale inside the water",
+      "Luminous bells",
+      "Depth-linked field notes"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/102-drift-tank/start",
+    "states": [
+      {
+        "key": "species",
+        "route": "/preview/102-drift-tank/species",
+        "label": "Species guide"
+      },
+      {
+        "key": "log",
+        "route": "/preview/102-drift-tank/log",
+        "label": "Dive log"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/102-drift-tank",
+    "neighbours": [
+      "107",
+      "109"
+    ],
+    "palette": {
+      "page": "#052044",
+      "surface": "#113764",
+      "ink": "#e5ffff",
+      "accent": "#60f5eb",
+      "pop": "#fe97d8"
+    },
+    "fonts": [
+      "Space Grotesk",
+      "DM Sans"
+    ],
+    "brief": "**Purpose.** Turn a depth gauge into a guide through an imaginary ocean. Explore marine life at Drift Aquarium.\n\n**Composition.** A vertical sounding line flanks a full-width tank. Floating jellyfish surround a field label, with a specimen index below the water.\n\n**Illustration and type.** Luminous translucent bells and curling ribbons sit in shafts of turquoise light. Use Space Grotesk for the display voice and DM Sans for reading.\n\n**Interaction.** Change depth to reveal a new species. Inspect its feeding habits and pin it to a persistent dive log.\n\n**Small screens.** The sounding line folds across the top. The label sits below the creatures with generous room for fingers.\n\n**Adaptation.** Draw the depth scale inside the water. Preserve the relationship between luminous bells and depth-linked field notes.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Aquarium"
+      ],
+      "visitorGoals": [
+        "Explore marine life"
+      ],
+      "conversionActions": [
+        "Save a sighting"
+      ],
+      "siteSize": "Exhibition",
+      "interactionTypes": [
+        "Species guide",
+        "Dive log"
+      ],
+      "keywords": [
+        "Drift Aquarium",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Draw the depth scale inside the water",
+        "Luminous bells",
+        "Depth-linked field notes"
+      ]
+    },
+    "patterns": [
+      "Draw the depth scale inside the water",
+      "Luminous bells",
+      "Depth-linked field notes"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "103",
+    "slug": "doodle-parlour",
+    "name": "Doodle Parlour",
+    "brand": "Longdog Club",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Let a very long dog lead the eye from bath to booking.",
+    "suitableFor": [
+      "Dog grooming",
+      "Local business"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A ribbon of opening hours crowns a centred salon sign. A dachshund stretches across a scalloped awning above a three-part price list.",
+      "navigation": "Choose a treatment from the price list and a free time on Saturday. Review or cancel the local reservation in Visit details.",
+      "typography": "Libre Baskerville + DM Sans",
+      "density": "Medium",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Rose ink, custard paper and a spotted coat soften the shop lettering.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Retain the wide animal silhouette",
+      "Scalloped valance",
+      "Service prices"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/103-doodle-parlour/start",
+    "states": [
+      {
+        "key": "book",
+        "route": "/preview/103-doodle-parlour/book",
+        "label": "Booking calendar"
+      },
+      {
+        "key": "visit",
+        "route": "/preview/103-doodle-parlour/visit",
+        "label": "Visit details"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/103-doodle-parlour",
+    "neighbours": [
+      "101",
+      "106"
+    ],
+    "palette": {
+      "page": "#ffbad4",
+      "surface": "#fff8e6",
+      "ink": "#532039",
+      "accent": "#a0ddfe",
+      "pop": "#ff774f"
+    },
+    "fonts": [
+      "Libre Baskerville",
+      "DM Sans"
+    ],
+    "brief": "**Purpose.** Let a very long dog lead the eye from bath to booking. Choose a grooming service at Longdog Club.\n\n**Composition.** A ribbon of opening hours crowns a centred salon sign. A dachshund stretches across a scalloped awning above a three-part price list.\n\n**Illustration and type.** Rose ink, custard paper and a spotted coat soften the shop lettering. Use Libre Baskerville for the display voice and DM Sans for reading.\n\n**Interaction.** Choose a treatment from the price list and a free time on Saturday. Review or cancel the local reservation in Visit details.\n\n**Small screens.** Keep the dog intact. Fold the three treatments into a single menu with the price and action on each line.\n\n**Adaptation.** Retain the wide animal silhouette. Preserve the relationship between scalloped valance and service prices.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Dog grooming"
+      ],
+      "visitorGoals": [
+        "Choose a grooming service"
+      ],
+      "conversionActions": [
+        "Reserve a time"
+      ],
+      "siteSize": "Local business",
+      "interactionTypes": [
+        "Booking calendar",
+        "Visit details"
+      ],
+      "keywords": [
+        "Longdog Club",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Retain the wide animal silhouette",
+        "Scalloped valance",
+        "Service prices"
+      ]
+    },
+    "patterns": [
+      "Retain the wide animal silhouette",
+      "Scalloped valance",
+      "Service prices"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "104",
+    "slug": "pixel-peaks",
+    "name": "Pixel Peaks",
+    "brand": "Peak Quest",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Give a walking guide the feel of a pocket adventure cartridge.",
+    "suitableFor": [
+      "Outdoor recreation",
+      "Interactive map"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A landscape fills a framed console. Numbered markers lead to a route readout and an album of summit badges.",
+      "navigation": "Select a landmark with a numbered pin or route row. Read directions and toggle a completion badge.",
+      "typography": "Press Start 2P + IBM Plex Mono",
+      "density": "High",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Stepped snow caps and blocky pine forests rise from a chunky green map. Use a bright yellow cursor.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Keep every pin on its landmark",
+      "Stepped terrain",
+      "Badge collection"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/104-pixel-peaks/start",
+    "states": [
+      {
+        "key": "trail",
+        "route": "/preview/104-pixel-peaks/trail",
+        "label": "Route notes"
+      },
+      {
+        "key": "badges",
+        "route": "/preview/104-pixel-peaks/badges",
+        "label": "Badge album"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/104-pixel-peaks",
+    "neighbours": [
+      "109",
+      "107"
+    ],
+    "palette": {
+      "page": "#17352e",
+      "surface": "#fff4cc",
+      "ink": "#122e28",
+      "accent": "#ffd457",
+      "pop": "#92eda6"
+    },
+    "fonts": [
+      "Press Start 2P",
+      "IBM Plex Mono"
+    ],
+    "brief": "**Purpose.** Give a walking guide the feel of a pocket adventure cartridge. Plan a walk at Peak Quest.\n\n**Composition.** A landscape fills a framed console. Numbered markers lead to a route readout and an album of summit badges.\n\n**Illustration and type.** Stepped snow caps and blocky pine forests rise from a chunky green map. Use a bright yellow cursor. Use Press Start 2P for the display voice and IBM Plex Mono for reading.\n\n**Interaction.** Select a landmark with a numbered pin or route row. Read directions and toggle a completion badge.\n\n**Small screens.** Keep markers anchored to the map percentages and let walking times wrap below the names.\n\n**Adaptation.** Keep every pin on its landmark. Preserve the relationship between stepped terrain and badge collection.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Outdoor recreation"
+      ],
+      "visitorGoals": [
+        "Plan a walk"
+      ],
+      "conversionActions": [
+        "Mark a trail complete"
+      ],
+      "siteSize": "Interactive map",
+      "interactionTypes": [
+        "Route notes",
+        "Badge album"
+      ],
+      "keywords": [
+        "Peak Quest",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Keep every pin on its landmark",
+        "Stepped terrain",
+        "Badge collection"
+      ]
+    },
+    "patterns": [
+      "Keep every pin on its landmark",
+      "Stepped terrain",
+      "Badge collection"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "105",
+    "slug": "panel-panic",
+    "name": "Panel Panic",
+    "brand": "Panel Panic!",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Make a festival programme read like a superhero strip.",
+    "suitableFor": [
+      "Festivals",
+      "Event site"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A shouting masthead tops an asymmetric grid. A towering robot panel shares a gutter with short event strips and a tear-off schedule.",
+      "navigation": "Open a session to see its artist and room. Star workshops and remove them from a personal running order.",
+      "typography": "Bebas Neue + DM Sans",
+      "density": "High",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Halftone red dots, slanting impact lines and heavy black rules give each panel a different volume.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Frame the headliner in ink",
+      "Halftone action panel",
+      "Chronological strips"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/105-panel-panic/start",
+    "states": [
+      {
+        "key": "show",
+        "route": "/preview/105-panel-panic/show",
+        "label": "Session details"
+      },
+      {
+        "key": "plan",
+        "route": "/preview/105-panel-panic/plan",
+        "label": "My line-up"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/105-panel-panic",
+    "neighbours": [
+      "104",
+      "110"
+    ],
+    "palette": {
+      "page": "#fff5d5",
+      "surface": "#ffe32d",
+      "ink": "#18111d",
+      "accent": "#ff564e",
+      "pop": "#63ccfd"
+    },
+    "fonts": [
+      "Bebas Neue",
+      "DM Sans"
+    ],
+    "brief": "**Purpose.** Make a festival programme read like a superhero strip. Explore the programme at Panel Panic!.\n\n**Composition.** A shouting masthead tops an asymmetric grid. A towering robot panel shares a gutter with short event strips and a tear-off schedule.\n\n**Illustration and type.** Halftone red dots, slanting impact lines and heavy black rules give each panel a different volume. Use Bebas Neue for the display voice and DM Sans for reading.\n\n**Interaction.** Open a session to see its artist and room. Star workshops and remove them from a personal running order.\n\n**Small screens.** Stack the robot over the time strips and keep the times in their own column.\n\n**Adaptation.** Frame the headliner in ink. Preserve the relationship between halftone action panel and chronological strips.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Festivals"
+      ],
+      "visitorGoals": [
+        "Explore the programme"
+      ],
+      "conversionActions": [
+        "Save a session"
+      ],
+      "siteSize": "Event site",
+      "interactionTypes": [
+        "Session details",
+        "My line-up"
+      ],
+      "keywords": [
+        "Panel Panic!",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Frame the headliner in ink",
+        "Halftone action panel",
+        "Chronological strips"
+      ]
+    },
+    "patterns": [
+      "Frame the headliner in ink",
+      "Halftone action panel",
+      "Chronological strips"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "106",
+    "slug": "snail-post",
+    "name": "Snail Post",
+    "brand": "Slow Post",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Turn a short note into a piece of seaside post.",
+    "suitableFor": [
+      "Stationery",
+      "Creative tool"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A tilted, striped postcard lies across a mint cutting mat. The left half carries an illustrated stamp and the right half is ruled for writing.",
+      "navigation": "Write a message and change the shell ink. Proof the card before filing a copy. Reopen a saved note to customise it.",
+      "typography": "Caveat + DM Sans",
+      "density": "Medium",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Hand lettering, air mail stripes and a spiral shell do the work of a stationery brand.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Keep the letter itself editable",
+      "Air mail border",
+      "Handwritten address"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/106-snail-post/start",
+    "states": [
+      {
+        "key": "proof",
+        "route": "/preview/106-snail-post/proof",
+        "label": "Print preview"
+      },
+      {
+        "key": "drawer",
+        "route": "/preview/106-snail-post/drawer",
+        "label": "Draft drawer"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/106-snail-post",
+    "neighbours": [
+      "103",
+      "111"
+    ],
+    "palette": {
+      "page": "#9cdaca",
+      "surface": "#fffbe5",
+      "ink": "#213e61",
+      "accent": "#e74739",
+      "pop": "#f9c667"
+    },
+    "fonts": [
+      "Caveat",
+      "DM Sans"
+    ],
+    "brief": "**Purpose.** Turn a short note into a piece of seaside post. Write a postcard at Slow Post.\n\n**Composition.** A tilted, striped postcard lies across a mint cutting mat. The left half carries an illustrated stamp and the right half is ruled for writing.\n\n**Illustration and type.** Hand lettering, air mail stripes and a spiral shell do the work of a stationery brand. Use Caveat for the display voice and DM Sans for reading.\n\n**Interaction.** Write a message and change the shell ink. Proof the card before filing a copy. Reopen a saved note to customise it.\n\n**Small screens.** Unfold the postcard vertically. Keep writing lines large and all three inks labelled.\n\n**Adaptation.** Keep the letter itself editable. Preserve the relationship between air mail border and handwritten address.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Stationery"
+      ],
+      "visitorGoals": [
+        "Write a postcard"
+      ],
+      "conversionActions": [
+        "Save a draft"
+      ],
+      "siteSize": "Creative tool",
+      "interactionTypes": [
+        "Print preview",
+        "Draft drawer"
+      ],
+      "keywords": [
+        "Slow Post",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Keep the letter itself editable",
+        "Air mail border",
+        "Handwritten address"
+      ]
+    },
+    "patterns": [
+      "Keep the letter itself editable",
+      "Air mail border",
+      "Handwritten address"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "107",
+    "slug": "orbit-club",
+    "name": "Orbit Club",
+    "brand": "Orbit Club",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Navigate a planetarium programme by orbiting its sun.",
+    "suitableFor": [
+      "Planetarium",
+      "Event site"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A circular orrery acts as the show picker beside a vertical instrument panel. A narrow departure board runs underneath.",
+      "navigation": "Pick a numbered world, then choose individual seats in a miniature dome. A perforated pass lists the session and your seats.",
+      "typography": "Space Grotesk + IBM Plex Mono",
+      "density": "Medium",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Speckled aubergine space, fine dotted ellipses and candy planets give the controls a sense of scale.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Keep the sun at the centre",
+      "Planet buttons",
+      "Dome seating diagram"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/107-orbit-club/start",
+    "states": [
+      {
+        "key": "seats",
+        "route": "/preview/107-orbit-club/seats",
+        "label": "Seat picker"
+      },
+      {
+        "key": "ticket",
+        "route": "/preview/107-orbit-club/ticket",
+        "label": "Show pass"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/107-orbit-club",
+    "neighbours": [
+      "102",
+      "105"
+    ],
+    "palette": {
+      "page": "#24164d",
+      "surface": "#392669",
+      "ink": "#fff6dd",
+      "accent": "#e8ff6a",
+      "pop": "#f9a3fc"
+    },
+    "fonts": [
+      "Space Grotesk",
+      "IBM Plex Mono"
+    ],
+    "brief": "**Purpose.** Navigate a planetarium programme by orbiting its sun. Choose a dome show at Orbit Club.\n\n**Composition.** A circular orrery acts as the show picker beside a vertical instrument panel. A narrow departure board runs underneath.\n\n**Illustration and type.** Speckled aubergine space, fine dotted ellipses and candy planets give the controls a sense of scale. Use Space Grotesk for the display voice and IBM Plex Mono for reading.\n\n**Interaction.** Pick a numbered world, then choose individual seats in a miniature dome. A perforated pass lists the session and your seats.\n\n**Small screens.** Place the instrument panel beneath the orrery. Enlarge hit targets independently of planet size.\n\n**Adaptation.** Keep the sun at the centre. Preserve the relationship between planet buttons and dome seating diagram.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Planetarium"
+      ],
+      "visitorGoals": [
+        "Choose a dome show"
+      ],
+      "conversionActions": [
+        "Reserve seats"
+      ],
+      "siteSize": "Event site",
+      "interactionTypes": [
+        "Seat picker",
+        "Show pass"
+      ],
+      "keywords": [
+        "Orbit Club",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Keep the sun at the centre",
+        "Planet buttons",
+        "Dome seating diagram"
+      ]
+    },
+    "patterns": [
+      "Keep the sun at the centre",
+      "Planet buttons",
+      "Dome seating diagram"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "108",
+    "slug": "short-stack",
+    "name": "Short Stack",
+    "brand": "Dot’s Diner",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Order breakfast straight from a laminated diner menu.",
+    "suitableFor": [
+      "Restaurant",
+      "Menu"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A checkerboard frames a double-page menu with an illustrated stack on the left and a ruled order pad on the right.",
+      "navigation": "Select a stack, customise its height and topping and add it to an itemised check. Remove individual plates to recalculate the total.",
+      "typography": "Libre Baskerville + DM Sans",
+      "density": "High",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Red pinstripes, a heavy italic wordmark and melting golden syrup evoke a roadside counter.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Use a centre fold",
+      "Syrup illustration",
+      "Ruled guest check"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/108-short-stack/start",
+    "states": [
+      {
+        "key": "plate",
+        "route": "/preview/108-short-stack/plate",
+        "label": "Customise plate"
+      },
+      {
+        "key": "check",
+        "route": "/preview/108-short-stack/check",
+        "label": "Guest check"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/108-short-stack",
+    "neighbours": [
+      "101",
+      "103"
+    ],
+    "palette": {
+      "page": "#b7e6d9",
+      "surface": "#fff6df",
+      "ink": "#622319",
+      "accent": "#dc4130",
+      "pop": "#fbb633"
+    },
+    "fonts": [
+      "Libre Baskerville",
+      "DM Sans"
+    ],
+    "brief": "**Purpose.** Order breakfast straight from a laminated diner menu. Choose breakfast at Dot’s Diner.\n\n**Composition.** A checkerboard frames a double-page menu with an illustrated stack on the left and a ruled order pad on the right.\n\n**Illustration and type.** Red pinstripes, a heavy italic wordmark and melting golden syrup evoke a roadside counter. Use Libre Baskerville for the display voice and DM Sans for reading.\n\n**Interaction.** Select a stack, customise its height and topping and add it to an itemised check. Remove individual plates to recalculate the total.\n\n**Small screens.** Read the sign and illustration first. The menu folds underneath with prices still aligned at the edge.\n\n**Adaptation.** Use a centre fold. Preserve the relationship between syrup illustration and ruled guest check.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Restaurant"
+      ],
+      "visitorGoals": [
+        "Choose breakfast"
+      ],
+      "conversionActions": [
+        "Build an order"
+      ],
+      "siteSize": "Menu",
+      "interactionTypes": [
+        "Customise plate",
+        "Guest check"
+      ],
+      "keywords": [
+        "Dot’s Diner",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Use a centre fold",
+        "Syrup illustration",
+        "Ruled guest check"
+      ]
+    },
+    "patterns": [
+      "Use a centre fold",
+      "Syrup illustration",
+      "Ruled guest check"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "109",
+    "slug": "pond-patrol",
+    "name": "Pond Patrol",
+    "brand": "Pond Patrol",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Turn a nature walk into an illustrated collecting sheet.",
+    "suitableFor": [
+      "Nature education",
+      "Field guide"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A ring-bound field sheet pairs a loose handwritten checklist with a grid of six animal stamps. Each tile doubles as a shortcut into the guide.",
+      "navigation": "Open a stamp to read its clue. Mark sightings, then revisit the collection to unmark or identify another creature.",
+      "typography": "Caveat + DM Sans",
+      "density": "High",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Simple paper shapes, crooked smiles and broken outlines recall cut-paper craft.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Make the animals the index",
+      "Stamp grid",
+      "Handwritten clues"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/109-pond-patrol/start",
+    "states": [
+      {
+        "key": "guide",
+        "route": "/preview/109-pond-patrol/guide",
+        "label": "Field notes"
+      },
+      {
+        "key": "book",
+        "route": "/preview/109-pond-patrol/book",
+        "label": "Sighting book"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/109-pond-patrol",
+    "neighbours": [
+      "104",
+      "102"
+    ],
+    "palette": {
+      "page": "#eaf5be",
+      "surface": "#fffde7",
+      "ink": "#153f35",
+      "accent": "#9fe1e6",
+      "pop": "#ffa967"
+    },
+    "fonts": [
+      "Caveat",
+      "DM Sans"
+    ],
+    "brief": "**Purpose.** Turn a nature walk into an illustrated collecting sheet. Identify pond life at Pond Patrol.\n\n**Composition.** A ring-bound field sheet pairs a loose handwritten checklist with a grid of six animal stamps. Each tile doubles as a shortcut into the guide.\n\n**Illustration and type.** Simple paper shapes, crooked smiles and broken outlines recall cut-paper craft. Use Caveat for the display voice and DM Sans for reading.\n\n**Interaction.** Open a stamp to read its clue. Mark sightings, then revisit the collection to unmark or identify another creature.\n\n**Small screens.** Use two stamp columns and move the book rings to the top of the sheet.\n\n**Adaptation.** Make the animals the index. Preserve the relationship between stamp grid and handwritten clues.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Nature education"
+      ],
+      "visitorGoals": [
+        "Identify pond life"
+      ],
+      "conversionActions": [
+        "Log a sighting"
+      ],
+      "siteSize": "Field guide",
+      "interactionTypes": [
+        "Field notes",
+        "Sighting book"
+      ],
+      "keywords": [
+        "Pond Patrol",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Make the animals the index",
+        "Stamp grid",
+        "Handwritten clues"
+      ]
+    },
+    "patterns": [
+      "Make the animals the index",
+      "Stamp grid",
+      "Handwritten clues"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "110",
+    "slug": "mallow-maker",
+    "name": "Mallow Maker",
+    "brand": "Odd Bods",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Build a mascot by snapping together its expression, fur and headgear.",
+    "suitableFor": [
+      "Toys",
+      "Configurator"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A central die-cut character sticker sits between two vertical tool trays. The shelf opens as a row of miniature toys.",
+      "navigation": "Pick fur, eyes and headgear. Sign a name tag to add the toy to the shelf, where any saved character can be edited as a new copy.",
+      "typography": "Archivo Black + Space Grotesk",
+      "density": "Medium",
+      "imagery": "Original interactive vector illustration",
+      "surface": "White vinyl edges and deep violet shadows keep the creature separate from a lilac dot screen.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Keep a bold white cut line",
+      "Face variations",
+      "Miniature saved toys"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/110-mallow-maker/start",
+    "states": [
+      {
+        "key": "tag",
+        "route": "/preview/110-mallow-maker/tag",
+        "label": "Name tag"
+      },
+      {
+        "key": "shelf",
+        "route": "/preview/110-mallow-maker/shelf",
+        "label": "Toy shelf"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/110-mallow-maker",
+    "neighbours": [
+      "109",
+      "101"
+    ],
+    "palette": {
+      "page": "#c2adff",
+      "surface": "#fffaf1",
+      "ink": "#251941",
+      "accent": "#b7fa76",
+      "pop": "#ff94bb"
+    },
+    "fonts": [
+      "Archivo Black",
+      "Space Grotesk"
+    ],
+    "brief": "**Purpose.** Build a mascot by snapping together its expression, fur and headgear. Design a character at Odd Bods.\n\n**Composition.** A central die-cut character sticker sits between two vertical tool trays. The shelf opens as a row of miniature toys.\n\n**Illustration and type.** White vinyl edges and deep violet shadows keep the creature separate from a lilac dot screen. Use Archivo Black for the display voice and Space Grotesk for reading.\n\n**Interaction.** Pick fur, eyes and headgear. Sign a name tag to add the toy to the shelf, where any saved character can be edited as a new copy.\n\n**Small screens.** Lift the character above both tool trays. Keep the colour controls in a single row.\n\n**Adaptation.** Keep a bold white cut line. Preserve the relationship between face variations and miniature saved toys.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Toys"
+      ],
+      "visitorGoals": [
+        "Design a character"
+      ],
+      "conversionActions": [
+        "Save a toy"
+      ],
+      "siteSize": "Configurator",
+      "interactionTypes": [
+        "Name tag",
+        "Toy shelf"
+      ],
+      "keywords": [
+        "Odd Bods",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Keep a bold white cut line",
+        "Face variations",
+        "Miniature saved toys"
+      ]
+    },
+    "patterns": [
+      "Keep a bold white cut line",
+      "Face variations",
+      "Miniature saved toys"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "111",
+    "slug": "moonlit-tales",
+    "name": "Moonlit Tales",
+    "brand": "Little Lantern",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Make the landscape carry a bedtime story from dusk to dawn.",
+    "suitableFor": [
+      "Children’s books",
+      "Story reader"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "An open sky leaves space for a centred title above a sleeping fox. Chapter links follow the contours of the valley.",
+      "navigation": "Read three short chapters, change text size and bookmark a favourite page. The sky brightens with the story.",
+      "typography": "Libre Baskerville + DM Sans",
+      "density": "Medium",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Layered purple hills, golden sparks and a curling tail create a quiet paper theatre.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Leave breathing room in the sky",
+      "Changing horizon",
+      "Chapter bookmarks"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/111-moonlit-tales/start",
+    "states": [
+      {
+        "key": "read",
+        "route": "/preview/111-moonlit-tales/read",
+        "label": "Story reader"
+      },
+      {
+        "key": "contents",
+        "route": "/preview/111-moonlit-tales/contents",
+        "label": "Chapter index"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/111-moonlit-tales",
+    "neighbours": [
+      "106",
+      "102"
+    ],
+    "palette": {
+      "page": "#1e214c",
+      "surface": "#323467",
+      "ink": "#fff2d0",
+      "accent": "#ffdb87",
+      "pop": "#ffa06c"
+    },
+    "fonts": [
+      "Libre Baskerville",
+      "DM Sans"
+    ],
+    "brief": "**Purpose.** Make the landscape carry a bedtime story from dusk to dawn. Read a bedtime story at Little Lantern.\n\n**Composition.** An open sky leaves space for a centred title above a sleeping fox. Chapter links follow the contours of the valley.\n\n**Illustration and type.** Layered purple hills, golden sparks and a curling tail create a quiet paper theatre. Use Libre Baskerville for the display voice and DM Sans for reading.\n\n**Interaction.** Read three short chapters, change text size and bookmark a favourite page. The sky brightens with the story.\n\n**Small screens.** Keep the fox and crescent in frame and place the title in a separate band above the valley.\n\n**Adaptation.** Leave breathing room in the sky. Preserve the relationship between changing horizon and chapter bookmarks.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Children’s books"
+      ],
+      "visitorGoals": [
+        "Read a bedtime story"
+      ],
+      "conversionActions": [
+        "Bookmark a page"
+      ],
+      "siteSize": "Story reader",
+      "interactionTypes": [
+        "Story reader",
+        "Chapter index"
+      ],
+      "keywords": [
+        "Little Lantern",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Leave breathing room in the sky",
+        "Changing horizon",
+        "Chapter bookmarks"
+      ]
+    },
+    "patterns": [
+      "Leave breathing room in the sky",
+      "Changing horizon",
+      "Chapter bookmarks"
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "112",
+    "slug": "parrot-phrases",
+    "name": "Parrot Phrases",
+    "brand": "Pico",
+    "family": "Cartoon & illustration",
+    "status": "needs-review",
+    "thesis": "Use one graphic bird to teach six useful Spanish phrases.",
+    "suitableFor": [
+      "Language learning",
+      "Application"
+    ],
+    "character": "Expressive",
+    "traits": {
+      "composition": "A slim numbered rail meets a red, blue and yellow exercise board. The beak points straight into the current flashcard.",
+      "navigation": "Flip translations, move through the deck and revisit any word. The quiz gives immediate corrections and a score after six answers.",
+      "typography": "Archivo Black + DM Sans",
+      "density": "Medium",
+      "imagery": "Original interactive vector illustration",
+      "surface": "Geometric quarters and semicircles fit edge to edge like wooden puzzle pieces.",
+      "motion": "Minimal"
+    },
+    "effort": "High",
+    "definingFeatures": [
+      "Let the bird occupy a full tile",
+      "Numbered lesson rail",
+      "Flip and recall controls"
+    ],
+    "adaptableChoices": [
+      "Fictional brand",
+      "Local catalogue and copy",
+      "Accent colours"
+    ],
+    "entryRoute": "/preview/112-parrot-phrases/start",
+    "states": [
+      {
+        "key": "review",
+        "route": "/preview/112-parrot-phrases/review",
+        "label": "Word list"
+      },
+      {
+        "key": "quiz",
+        "route": "/preview/112-parrot-phrases/quiz",
+        "label": "Quick quiz"
+      }
+    ],
+    "referenceImages": [],
+    "sourcePath": "src/designs/112-parrot-phrases",
+    "neighbours": [
+      "109",
+      "104"
+    ],
+    "palette": {
+      "page": "#f9f5e7",
+      "surface": "#ffffff",
+      "ink": "#151d49",
+      "accent": "#ff693a",
+      "pop": "#ffe443"
+    },
+    "fonts": [
+      "Archivo Black",
+      "DM Sans"
+    ],
+    "brief": "**Purpose.** Use one graphic bird to teach six useful Spanish phrases. Practise Spanish at Pico.\n\n**Composition.** A slim numbered rail meets a red, blue and yellow exercise board. The beak points straight into the current flashcard.\n\n**Illustration and type.** Geometric quarters and semicircles fit edge to edge like wooden puzzle pieces. Use Archivo Black for the display voice and DM Sans for reading.\n\n**Interaction.** Flip translations, move through the deck and revisit any word. The quiz gives immediate corrections and a score after six answers.\n\n**Small screens.** Rearrange the chapter rail horizontally, then stack the bird above the question. Keep the next button close to the card.\n\n**Adaptation.** Let the bird occupy a full tile. Preserve the relationship between numbered lesson rail and flip and recall controls.",
+    "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+    "discovery": {
+      "industries": [
+        "Language learning"
+      ],
+      "visitorGoals": [
+        "Practise Spanish"
+      ],
+      "conversionActions": [
+        "Review vocabulary"
+      ],
+      "siteSize": "Application",
+      "interactionTypes": [
+        "Word list",
+        "Quick quiz"
+      ],
+      "keywords": [
+        "Pico",
+        "cartoony",
+        "colorful",
+        "colourful",
+        "cartoon",
+        "illustrated",
+        "mascot",
+        "Let the bird occupy a full tile",
+        "Numbered lesson rail",
+        "Flip and recall controls"
+      ]
+    },
+    "patterns": [
+      "Let the bird occupy a full tile",
+      "Numbered lesson rail",
+      "Flip and recall controls"
+    ]
   }
 ]

@@ -1,0 +1,64 @@
+{
+  "designId": "106",
+  "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+  "capturedAt": "2026-12-31T23:37:34.298Z",
+  "browser": "159.0.4402.78",
+  "captures": [
+    {
+      "file": "/previews/106/desktop.jpg",
+      "url": "/previews/106/desktop.jpg",
+      "route": "/preview/106-snail-post/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+      "sha256": "ef749a644f86ce4aaa5e9adc393bf6710e84cb5390ec92729a107930b709c83e",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/106/mobile.jpg",
+      "url": "/previews/106/mobile.jpg",
+      "route": "/preview/106-snail-post/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+      "sha256": "e71d31f0b3fc1f52fae39d3c1f29ebb311aafbcaebd9f7c4b66baced7ae68910",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/106/detail.jpg",
+      "url": "/previews/106/detail.jpg",
+      "route": "/preview/106-snail-post/proof",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "proof",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+      "sha256": "f33875d321f1b16017b29c8d92806d4387e45ba09caa24bec968a373b429dc22",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/106/full-page.jpg",
+      "url": "/previews/106/full-page.jpg",
+      "route": "/preview/106-snail-post/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+      "sha256": "280597df658088674629bae70467dc73b2aa40b75b85ed616db7956581c824a2",
+      "fullPage": true
+    }
+  ]
+}

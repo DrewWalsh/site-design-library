@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import LiveThumbnail from './LiveThumbnail.vue';
 import { computed, ref } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { designs, families, thumbnail } from './data';
@@ -92,7 +93,7 @@ function toggle(id: string) {
       <div class="g-counter">
         <strong>{{ designs.length.toString().padStart(2, '0') }}</strong
         ><span>DESIGN REFERENCES</span
-        ><small>{{ designs.filter((d) => d.status === 'ready').length }} ready to explore</small>
+        ><small>{{ designs.filter((d) => d.status === 'ready').length }} with ZIP downloads</small>
       </div>
     </section>
     <div class="g-library">
@@ -228,17 +229,8 @@ function toggle(id: string) {
                   :alt="d.name + ' desktop specimen'"
                   loading="lazy"
                   width="1440"
-                  height="1000"
-                />
-                <div
-                  v-else
-                  class="g-pending"
-                  :style="{ background: d.palette.page, color: d.palette.ink }"
-                >
-                  <span>{{ d.id }}</span
-                  ><strong>{{ d.name }}</strong
-                  ><small>{{ d.status }} · Preview capture in progress</small>
-                </div></RouterLink
+                  height="1000" />
+                <LiveThumbnail v-else :url="d.entryRoute" /></RouterLink
               ><label class="g-compare-check" :class="{ checked: selection.includes(d.id) }"
                 ><input
                   type="checkbox"

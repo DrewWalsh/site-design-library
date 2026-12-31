@@ -1,0 +1,64 @@
+{
+  "designId": "102",
+  "sourceRevision": "sha256:838adcd9b7a15176f3619ea53b1ebd3b2c1e88d573ff4e084e16aa35e0fbe0a6",
+  "capturedAt": "2026-12-31T23:34:35.444Z",
+  "browser": "159.0.4402.78",
+  "captures": [
+    {
+      "file": "/previews/102/desktop.jpg",
+      "url": "/previews/102/desktop.jpg",
+      "route": "/preview/102-drift-tank/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:838adcd9b7a15176f3619ea53b1ebd3b2c1e88d573ff4e084e16aa35e0fbe0a6",
+      "sha256": "583e705f783fc307889ec31fe51ff5168db6e47c45b448dff16c4927d2e6420f",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/102/mobile.jpg",
+      "url": "/previews/102/mobile.jpg",
+      "route": "/preview/102-drift-tank/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:838adcd9b7a15176f3619ea53b1ebd3b2c1e88d573ff4e084e16aa35e0fbe0a6",
+      "sha256": "71326b5f1cab51c29def56f98009b73685dcd8722e23ad133cedbffcc96266a2",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/102/detail.jpg",
+      "url": "/previews/102/detail.jpg",
+      "route": "/preview/102-drift-tank/species",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "species",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:838adcd9b7a15176f3619ea53b1ebd3b2c1e88d573ff4e084e16aa35e0fbe0a6",
+      "sha256": "9e1c9005eeff514bc15224152eb4c0dba9b99488c022f5f47a6a9f8d7398429b",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/102/full-page.jpg",
+      "url": "/previews/102/full-page.jpg",
+      "route": "/preview/102-drift-tank/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:838adcd9b7a15176f3619ea53b1ebd3b2c1e88d573ff4e084e16aa35e0fbe0a6",
+      "sha256": "ade77941b214bc414ef7f0b4af95782263e27639d6c5c377c871e2ec5063389f",
+      "fullPage": true
+    }
+  ]
+}

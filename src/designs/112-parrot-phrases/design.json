@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "id": "112",
+  "slug": "parrot-phrases",
+  "name": "Parrot Phrases",
+  "brand": "Pico",
+  "family": "Cartoon & illustration",
+  "status": "needs-review",
+  "thesis": "Use one graphic bird to teach six useful Spanish phrases.",
+  "suitableFor": [
+    "Language learning",
+    "Application"
+  ],
+  "character": "Expressive",
+  "traits": {
+    "composition": "A slim numbered rail meets a red, blue and yellow exercise board. The beak points straight into the current flashcard.",
+    "navigation": "Flip translations, move through the deck and revisit any word. The quiz gives immediate corrections and a score after six answers.",
+    "typography": "Archivo Black + DM Sans",
+    "density": "Medium",
+    "imagery": "Original interactive vector illustration",
+    "surface": "Geometric quarters and semicircles fit edge to edge like wooden puzzle pieces.",
+    "motion": "Minimal"
+  },
+  "effort": "High",
+  "definingFeatures": [
+    "Let the bird occupy a full tile",
+    "Numbered lesson rail",
+    "Flip and recall controls"
+  ],
+  "adaptableChoices": [
+    "Fictional brand",
+    "Local catalogue and copy",
+    "Accent colours"
+  ],
+  "entryRoute": "/preview/112-parrot-phrases/start",
+  "states": [
+    {
+      "key": "review",
+      "route": "/preview/112-parrot-phrases/review",
+      "label": "Word list"
+    },
+    {
+      "key": "quiz",
+      "route": "/preview/112-parrot-phrases/quiz",
+      "label": "Quick quiz"
+    }
+  ],
+  "referenceImages": [
+    {
+      "file": "/previews/112/desktop.jpg",
+      "url": "/previews/112/desktop.jpg",
+      "route": "/preview/112-parrot-phrases/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+      "sha256": "f229bb1a390a631bf0f3e2a07d45a914eead4826606b840caad8d2ab236c9da9",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/112/mobile.jpg",
+      "url": "/previews/112/mobile.jpg",
+      "route": "/preview/112-parrot-phrases/start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+      "sha256": "8dcaebcc8f7f7f6a05ddea0b5816ef74c0a46b2daf2577b99598d570ffda9b62",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/112/detail.jpg",
+      "url": "/previews/112/detail.jpg",
+      "route": "/preview/112-parrot-phrases/review",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "review",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+      "sha256": "119856f71868724926682c4e13ca69f4e24d5d19df164d4e1961f1e0c0b047df",
+      "fullPage": false
+    },
+    {
+      "file": "/previews/112/full-page.jpg",
+      "url": "/previews/112/full-page.jpg",
+      "route": "/preview/112-parrot-phrases/start",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "state": "start",
+      "fixture": "deterministic-2026-11-v1",
+      "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+      "sha256": "f229bb1a390a631bf0f3e2a07d45a914eead4826606b840caad8d2ab236c9da9",
+      "fullPage": true
+    }
+  ],
+  "sourcePath": "src/designs/112-parrot-phrases",
+  "neighbours": [
+    "109",
+    "104"
+  ],
+  "palette": {
+    "page": "#f9f5e7",
+    "surface": "#ffffff",
+    "ink": "#151d49",
+    "accent": "#ff693a",
+    "pop": "#ffe443"
+  },
+  "fonts": [
+    "Archivo Black",
+    "DM Sans"
+  ],
+  "brief": "**Purpose.** Use one graphic bird to teach six useful Spanish phrases. Practise Spanish at Pico.\n\n**Composition.** A slim numbered rail meets a red, blue and yellow exercise board. The beak points straight into the current flashcard.\n\n**Illustration and type.** Geometric quarters and semicircles fit edge to edge like wooden puzzle pieces. Use Archivo Black for the display voice and DM Sans for reading.\n\n**Interaction.** Flip translations, move through the deck and revisit any word. The quiz gives immediate corrections and a score after six answers.\n\n**Small screens.** Rearrange the chapter rail horizontally, then stack the bird above the question. Keep the next button close to the card.\n\n**Adaptation.** Let the bird occupy a full tile. Preserve the relationship between numbered lesson rail and flip and recall controls.",
+  "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
+  "discovery": {
+    "industries": [
+      "Language learning"
+    ],
+    "visitorGoals": [
+      "Practise Spanish"
+    ],
+    "conversionActions": [
+      "Review vocabulary"
+    ],
+    "siteSize": "Application",
+    "interactionTypes": [
+      "Word list",
+      "Quick quiz"
+    ],
+    "keywords": [
+      "Pico",
+      "cartoony",
+      "colorful",
+      "colourful",
+      "cartoon",
+      "illustrated",
+      "mascot",
+      "Let the bird occupy a full tile",
+      "Numbered lesson rail",
+      "Flip and recall controls"
+    ]
+  },
+  "patterns": [
+    "Let the bird occupy a full tile",
+    "Numbered lesson rail",
+    "Flip and recall controls"
+  ]
+}
