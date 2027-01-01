@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import LiveThumbnail from './LiveThumbnail.vue';
 import { computed, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { designs, thumbnail } from './data';
@@ -58,7 +57,7 @@ function change(index: number, id: string) {
             "
             :alt="d.name + ' ' + viewport + ' capture'"
           />
-          <LiveThumbnail v-else :url="d.entryRoute" :phone="viewport === 'phone'" />
+          <p v-else>Reference capture pending.</p>
         </div>
         <h2>
           <span>{{ d.id }}</span> {{ d.name }}

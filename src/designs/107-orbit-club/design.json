@@ -5,12 +5,9 @@
   "name": "Orbit Club",
   "brand": "Orbit Club",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Navigate a planetarium programme by orbiting its sun.",
-  "suitableFor": [
-    "Planetarium",
-    "Event site"
-  ],
+  "suitableFor": ["Planetarium", "Event site"],
   "character": "Expressive",
   "traits": {
     "composition": "A circular orrery acts as the show picker beside a vertical instrument panel. A narrow departure board runs underneath.",
@@ -22,16 +19,8 @@
     "motion": "Minimal"
   },
   "effort": "High",
-  "definingFeatures": [
-    "Keep the sun at the centre",
-    "Planet buttons",
-    "Dome seating diagram"
-  ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "definingFeatures": ["Keep the sun at the centre", "Planet buttons", "Dome seating diagram"],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/107-orbit-club/start",
   "states": [
     {
@@ -48,7 +37,7 @@
   "referenceImages": [
     {
       "file": "/previews/107/desktop.jpg",
-      "url": "/previews/107/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/81c3af8cc0f7926f-desktop.jpg",
       "route": "/preview/107-orbit-club/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +51,7 @@
     },
     {
       "file": "/previews/107/mobile.jpg",
-      "url": "/previews/107/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/549a7cda02ed39b7-mobile.jpg",
       "route": "/preview/107-orbit-club/start",
       "viewport": {
         "width": 390,
@@ -76,7 +65,7 @@
     },
     {
       "file": "/previews/107/detail.jpg",
-      "url": "/previews/107/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/9c92bc7c4fe0f000-detail.jpg",
       "route": "/preview/107-orbit-club/seats",
       "viewport": {
         "width": 1440,
@@ -90,7 +79,7 @@
     },
     {
       "file": "/previews/107/full-page.jpg",
-      "url": "/previews/107/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/e29943355cfe51b0-full-page.jpg",
       "route": "/preview/107-orbit-club/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +93,7 @@
     }
   ],
   "sourcePath": "src/designs/107-orbit-club",
-  "neighbours": [
-    "102",
-    "105"
-  ],
+  "neighbours": ["102", "105"],
   "palette": {
     "page": "#24164d",
     "surface": "#392669",
@@ -115,27 +101,15 @@
     "accent": "#e8ff6a",
     "pop": "#f9a3fc"
   },
-  "fonts": [
-    "Space Grotesk",
-    "IBM Plex Mono"
-  ],
+  "fonts": ["Space Grotesk", "IBM Plex Mono"],
   "brief": "**Purpose.** Navigate a planetarium programme by orbiting its sun. Choose a dome show at Orbit Club.\n\n**Composition.** A circular orrery acts as the show picker beside a vertical instrument panel. A narrow departure board runs underneath.\n\n**Illustration and type.** Speckled aubergine space, fine dotted ellipses and candy planets give the controls a sense of scale. Use Space Grotesk for the display voice and IBM Plex Mono for reading.\n\n**Interaction.** Pick a numbered world, then choose individual seats in a miniature dome. A perforated pass lists the session and your seats.\n\n**Small screens.** Place the instrument panel beneath the orrery. Enlarge hit targets independently of planet size.\n\n**Adaptation.** Keep the sun at the centre. Preserve the relationship between planet buttons and dome seating diagram.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Planetarium"
-    ],
-    "visitorGoals": [
-      "Choose a dome show"
-    ],
-    "conversionActions": [
-      "Reserve seats"
-    ],
+    "industries": ["Planetarium"],
+    "visitorGoals": ["Choose a dome show"],
+    "conversionActions": ["Reserve seats"],
     "siteSize": "Event site",
-    "interactionTypes": [
-      "Seat picker",
-      "Show pass"
-    ],
+    "interactionTypes": ["Seat picker", "Show pass"],
     "keywords": [
       "Orbit Club",
       "cartoony",
@@ -149,9 +123,5 @@
       "Dome seating diagram"
     ]
   },
-  "patterns": [
-    "Keep the sun at the centre",
-    "Planet buttons",
-    "Dome seating diagram"
-  ]
+  "patterns": ["Keep the sun at the centre", "Planet buttons", "Dome seating diagram"]
 }

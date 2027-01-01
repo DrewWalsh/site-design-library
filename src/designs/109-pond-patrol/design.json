@@ -5,12 +5,9 @@
   "name": "Pond Patrol",
   "brand": "Pond Patrol",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Turn a nature walk into an illustrated collecting sheet.",
-  "suitableFor": [
-    "Nature education",
-    "Field guide"
-  ],
+  "suitableFor": ["Nature education", "Field guide"],
   "character": "Expressive",
   "traits": {
     "composition": "A ring-bound field sheet pairs a loose handwritten checklist with a grid of six animal stamps. Each tile doubles as a shortcut into the guide.",
@@ -22,16 +19,8 @@
     "motion": "Minimal"
   },
   "effort": "High",
-  "definingFeatures": [
-    "Make the animals the index",
-    "Stamp grid",
-    "Handwritten clues"
-  ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "definingFeatures": ["Make the animals the index", "Stamp grid", "Handwritten clues"],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/109-pond-patrol/start",
   "states": [
     {
@@ -48,7 +37,7 @@
   "referenceImages": [
     {
       "file": "/previews/109/desktop.jpg",
-      "url": "/previews/109/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/a586c5e5fa549a0f-desktop.jpg",
       "route": "/preview/109-pond-patrol/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +51,7 @@
     },
     {
       "file": "/previews/109/mobile.jpg",
-      "url": "/previews/109/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/93481d0fa5e44f4d-mobile.jpg",
       "route": "/preview/109-pond-patrol/start",
       "viewport": {
         "width": 390,
@@ -76,7 +65,7 @@
     },
     {
       "file": "/previews/109/detail.jpg",
-      "url": "/previews/109/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/19419dfab0e1dff0-detail.jpg",
       "route": "/preview/109-pond-patrol/guide",
       "viewport": {
         "width": 1440,
@@ -90,7 +79,7 @@
     },
     {
       "file": "/previews/109/full-page.jpg",
-      "url": "/previews/109/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/4ec04a85dec9b448-full-page.jpg",
       "route": "/preview/109-pond-patrol/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +93,7 @@
     }
   ],
   "sourcePath": "src/designs/109-pond-patrol",
-  "neighbours": [
-    "104",
-    "102"
-  ],
+  "neighbours": ["104", "102"],
   "palette": {
     "page": "#eaf5be",
     "surface": "#fffde7",
@@ -115,27 +101,15 @@
     "accent": "#9fe1e6",
     "pop": "#ffa967"
   },
-  "fonts": [
-    "Caveat",
-    "DM Sans"
-  ],
+  "fonts": ["Caveat", "DM Sans"],
   "brief": "**Purpose.** Turn a nature walk into an illustrated collecting sheet. Identify pond life at Pond Patrol.\n\n**Composition.** A ring-bound field sheet pairs a loose handwritten checklist with a grid of six animal stamps. Each tile doubles as a shortcut into the guide.\n\n**Illustration and type.** Simple paper shapes, crooked smiles and broken outlines recall cut-paper craft. Use Caveat for the display voice and DM Sans for reading.\n\n**Interaction.** Open a stamp to read its clue. Mark sightings, then revisit the collection to unmark or identify another creature.\n\n**Small screens.** Use two stamp columns and move the book rings to the top of the sheet.\n\n**Adaptation.** Make the animals the index. Preserve the relationship between stamp grid and handwritten clues.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Nature education"
-    ],
-    "visitorGoals": [
-      "Identify pond life"
-    ],
-    "conversionActions": [
-      "Log a sighting"
-    ],
+    "industries": ["Nature education"],
+    "visitorGoals": ["Identify pond life"],
+    "conversionActions": ["Log a sighting"],
     "siteSize": "Field guide",
-    "interactionTypes": [
-      "Field notes",
-      "Sighting book"
-    ],
+    "interactionTypes": ["Field notes", "Sighting book"],
     "keywords": [
       "Pond Patrol",
       "cartoony",
@@ -149,9 +123,5 @@
       "Handwritten clues"
     ]
   },
-  "patterns": [
-    "Make the animals the index",
-    "Stamp grid",
-    "Handwritten clues"
-  ]
+  "patterns": ["Make the animals the index", "Stamp grid", "Handwritten clues"]
 }

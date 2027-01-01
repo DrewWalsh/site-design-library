@@ -6,7 +6,7 @@
   "captures": [
     {
       "file": "/previews/109/desktop.jpg",
-      "url": "/previews/109/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/a586c5e5fa549a0f-desktop.jpg",
       "route": "/preview/109-pond-patrol/start",
       "viewport": {
         "width": 1440,
@@ -20,7 +20,7 @@
     },
     {
       "file": "/previews/109/mobile.jpg",
-      "url": "/previews/109/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/93481d0fa5e44f4d-mobile.jpg",
       "route": "/preview/109-pond-patrol/start",
       "viewport": {
         "width": 390,
@@ -34,7 +34,7 @@
     },
     {
       "file": "/previews/109/detail.jpg",
-      "url": "/previews/109/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/19419dfab0e1dff0-detail.jpg",
       "route": "/preview/109-pond-patrol/guide",
       "viewport": {
         "width": 1440,
@@ -48,7 +48,7 @@
     },
     {
       "file": "/previews/109/full-page.jpg",
-      "url": "/previews/109/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/4ec04a85dec9b448-full-page.jpg",
       "route": "/preview/109-pond-patrol/start",
       "viewport": {
         "width": 1440,

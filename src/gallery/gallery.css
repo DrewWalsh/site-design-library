@@ -1509,11 +1509,3 @@ p {
   background: #ff7645;
   box-shadow: inset -3px -3px #953dac;
 }
-.g-live-sample {
-  display: block;
-  border: 1px solid var(--g-line);
-  width: 100%;
-  padding: 0;
-  background: transparent;
-  cursor: zoom-in;
-}

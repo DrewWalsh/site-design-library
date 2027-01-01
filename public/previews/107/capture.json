@@ -6,7 +6,7 @@
   "captures": [
     {
       "file": "/previews/107/desktop.jpg",
-      "url": "/previews/107/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/81c3af8cc0f7926f-desktop.jpg",
       "route": "/preview/107-orbit-club/start",
       "viewport": {
         "width": 1440,
@@ -20,7 +20,7 @@
     },
     {
       "file": "/previews/107/mobile.jpg",
-      "url": "/previews/107/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/549a7cda02ed39b7-mobile.jpg",
       "route": "/preview/107-orbit-club/start",
       "viewport": {
         "width": 390,
@@ -34,7 +34,7 @@
     },
     {
       "file": "/previews/107/detail.jpg",
-      "url": "/previews/107/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/9c92bc7c4fe0f000-detail.jpg",
       "route": "/preview/107-orbit-club/seats",
       "viewport": {
         "width": 1440,
@@ -48,7 +48,7 @@
     },
     {
       "file": "/previews/107/full-page.jpg",
-      "url": "/previews/107/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/e29943355cfe51b0-full-page.jpg",
       "route": "/preview/107-orbit-club/start",
       "viewport": {
         "width": 1440,

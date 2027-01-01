@@ -6,7 +6,7 @@
   "captures": [
     {
       "file": "/previews/111/desktop.jpg",
-      "url": "/previews/111/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/44ecccad0eab616b-desktop.jpg",
       "route": "/preview/111-moonlit-tales/start",
       "viewport": {
         "width": 1440,
@@ -20,7 +20,7 @@
     },
     {
       "file": "/previews/111/mobile.jpg",
-      "url": "/previews/111/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/e472c63c34b9510c-mobile.jpg",
       "route": "/preview/111-moonlit-tales/start",
       "viewport": {
         "width": 390,
@@ -34,7 +34,7 @@
     },
     {
       "file": "/previews/111/detail.jpg",
-      "url": "/previews/111/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/cdb1613deabacb86-detail.jpg",
       "route": "/preview/111-moonlit-tales/read",
       "viewport": {
         "width": 1440,
@@ -48,7 +48,7 @@
     },
     {
       "file": "/previews/111/full-page.jpg",
-      "url": "/previews/111/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/5d39ebf38a31f1c6-full-page.jpg",
       "route": "/preview/111-moonlit-tales/start",
       "viewport": {
         "width": 1440,

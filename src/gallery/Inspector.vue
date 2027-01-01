@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import LiveThumbnail from './LiveThumbnail.vue';
 import { ref, computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { designs, makePrompt, repository, thumbnail, downloadUrl } from './data';
@@ -124,14 +123,10 @@ async function copy() {
             width="1440"
             height="1000"
           />
-          <button
-            v-else
-            class="g-live-sample"
-            aria-label="Explore the specimen"
-            @click="tab = 'Live preview'"
-          >
-            <LiveThumbnail :url="d.entryRoute" />
-          </button>
+          <div v-else class="g-empty">
+            <p>Working specimen available. Reference capture pending.</p>
+            <button class="g-button" @click="tab = 'Live preview'">Explore the specimen</button>
+          </div>
           <section class="g-brief-section" v-for="section in sections" :key="section.title">
             <h2>{{ section.title }}</h2>
             <p>{{ section.text }}</p>

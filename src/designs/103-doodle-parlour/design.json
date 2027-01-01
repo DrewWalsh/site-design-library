@@ -5,12 +5,9 @@
   "name": "Doodle Parlour",
   "brand": "Longdog Club",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Let a very long dog lead the eye from bath to booking.",
-  "suitableFor": [
-    "Dog grooming",
-    "Local business"
-  ],
+  "suitableFor": ["Dog grooming", "Local business"],
   "character": "Expressive",
   "traits": {
     "composition": "A ribbon of opening hours crowns a centred salon sign. A dachshund stretches across a scalloped awning above a three-part price list.",
@@ -22,16 +19,8 @@
     "motion": "Minimal"
   },
   "effort": "High",
-  "definingFeatures": [
-    "Retain the wide animal silhouette",
-    "Scalloped valance",
-    "Service prices"
-  ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "definingFeatures": ["Retain the wide animal silhouette", "Scalloped valance", "Service prices"],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/103-doodle-parlour/start",
   "states": [
     {
@@ -48,7 +37,7 @@
   "referenceImages": [
     {
       "file": "/previews/103/desktop.jpg",
-      "url": "/previews/103/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/526f114fcad4abb5-desktop.jpg",
       "route": "/preview/103-doodle-parlour/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +51,7 @@
     },
     {
       "file": "/previews/103/mobile.jpg",
-      "url": "/previews/103/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/71a6a819ec4bbbd0-mobile.jpg",
       "route": "/preview/103-doodle-parlour/start",
       "viewport": {
         "width": 390,
@@ -76,7 +65,7 @@
     },
     {
       "file": "/previews/103/detail.jpg",
-      "url": "/previews/103/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/421088612550e1b9-detail.jpg",
       "route": "/preview/103-doodle-parlour/book",
       "viewport": {
         "width": 1440,
@@ -90,7 +79,7 @@
     },
     {
       "file": "/previews/103/full-page.jpg",
-      "url": "/previews/103/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/9c4e5dbbc90cecc9-full-page.jpg",
       "route": "/preview/103-doodle-parlour/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +93,7 @@
     }
   ],
   "sourcePath": "src/designs/103-doodle-parlour",
-  "neighbours": [
-    "101",
-    "106"
-  ],
+  "neighbours": ["101", "106"],
   "palette": {
     "page": "#ffbad4",
     "surface": "#fff8e6",
@@ -115,27 +101,15 @@
     "accent": "#a0ddfe",
     "pop": "#ff774f"
   },
-  "fonts": [
-    "Libre Baskerville",
-    "DM Sans"
-  ],
+  "fonts": ["Libre Baskerville", "DM Sans"],
   "brief": "**Purpose.** Let a very long dog lead the eye from bath to booking. Choose a grooming service at Longdog Club.\n\n**Composition.** A ribbon of opening hours crowns a centred salon sign. A dachshund stretches across a scalloped awning above a three-part price list.\n\n**Illustration and type.** Rose ink, custard paper and a spotted coat soften the shop lettering. Use Libre Baskerville for the display voice and DM Sans for reading.\n\n**Interaction.** Choose a treatment from the price list and a free time on Saturday. Review or cancel the local reservation in Visit details.\n\n**Small screens.** Keep the dog intact. Fold the three treatments into a single menu with the price and action on each line.\n\n**Adaptation.** Retain the wide animal silhouette. Preserve the relationship between scalloped valance and service prices.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Dog grooming"
-    ],
-    "visitorGoals": [
-      "Choose a grooming service"
-    ],
-    "conversionActions": [
-      "Reserve a time"
-    ],
+    "industries": ["Dog grooming"],
+    "visitorGoals": ["Choose a grooming service"],
+    "conversionActions": ["Reserve a time"],
     "siteSize": "Local business",
-    "interactionTypes": [
-      "Booking calendar",
-      "Visit details"
-    ],
+    "interactionTypes": ["Booking calendar", "Visit details"],
     "keywords": [
       "Longdog Club",
       "cartoony",
@@ -149,9 +123,5 @@
       "Service prices"
     ]
   },
-  "patterns": [
-    "Retain the wide animal silhouette",
-    "Scalloped valance",
-    "Service prices"
-  ]
+  "patterns": ["Retain the wide animal silhouette", "Scalloped valance", "Service prices"]
 }

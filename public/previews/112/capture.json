@@ -6,7 +6,7 @@
   "captures": [
     {
       "file": "/previews/112/desktop.jpg",
-      "url": "/previews/112/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/f229bb1a390a631b-desktop.jpg",
       "route": "/preview/112-parrot-phrases/start",
       "viewport": {
         "width": 1440,
@@ -20,7 +20,7 @@
     },
     {
       "file": "/previews/112/mobile.jpg",
-      "url": "/previews/112/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/8dcaebcc8f7f7f6a-mobile.jpg",
       "route": "/preview/112-parrot-phrases/start",
       "viewport": {
         "width": 390,
@@ -34,7 +34,7 @@
     },
     {
       "file": "/previews/112/detail.jpg",
-      "url": "/previews/112/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/119856f718687249-detail.jpg",
       "route": "/preview/112-parrot-phrases/review",
       "viewport": {
         "width": 1440,
@@ -48,7 +48,7 @@
     },
     {
       "file": "/previews/112/full-page.jpg",
-      "url": "/previews/112/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/f229bb1a390a631b-full-page.jpg",
       "route": "/preview/112-parrot-phrases/start",
       "viewport": {
         "width": 1440,

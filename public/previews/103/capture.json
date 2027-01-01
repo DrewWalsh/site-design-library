@@ -6,7 +6,7 @@
   "captures": [
     {
       "file": "/previews/103/desktop.jpg",
-      "url": "/previews/103/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/526f114fcad4abb5-desktop.jpg",
       "route": "/preview/103-doodle-parlour/start",
       "viewport": {
         "width": 1440,
@@ -20,7 +20,7 @@
     },
     {
       "file": "/previews/103/mobile.jpg",
-      "url": "/previews/103/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/71a6a819ec4bbbd0-mobile.jpg",
       "route": "/preview/103-doodle-parlour/start",
       "viewport": {
         "width": 390,
@@ -34,7 +34,7 @@
     },
     {
       "file": "/previews/103/detail.jpg",
-      "url": "/previews/103/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/421088612550e1b9-detail.jpg",
       "route": "/preview/103-doodle-parlour/book",
       "viewport": {
         "width": 1440,
@@ -48,7 +48,7 @@
     },
     {
       "file": "/previews/103/full-page.jpg",
-      "url": "/previews/103/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/9c4e5dbbc90cecc9-full-page.jpg",
       "route": "/preview/103-doodle-parlour/start",
       "viewport": {
         "width": 1440,

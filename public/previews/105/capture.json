@@ -6,7 +6,7 @@
   "captures": [
     {
       "file": "/previews/105/desktop.jpg",
-      "url": "/previews/105/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/d554baeac293fc92-desktop.jpg",
       "route": "/preview/105-panel-panic/start",
       "viewport": {
         "width": 1440,
@@ -20,7 +20,7 @@
     },
     {
       "file": "/previews/105/mobile.jpg",
-      "url": "/previews/105/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/237e6c22a1bd6a68-mobile.jpg",
       "route": "/preview/105-panel-panic/start",
       "viewport": {
         "width": 390,
@@ -34,7 +34,7 @@
     },
     {
       "file": "/previews/105/detail.jpg",
-      "url": "/previews/105/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/1507eaf8a7b01a3a-detail.jpg",
       "route": "/preview/105-panel-panic/show",
       "viewport": {
         "width": 1440,
@@ -48,7 +48,7 @@
     },
     {
       "file": "/previews/105/full-page.jpg",
-      "url": "/previews/105/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/9fdb37aa60c4511d-full-page.jpg",
       "route": "/preview/105-panel-panic/start",
       "viewport": {
         "width": 1440,

@@ -5,12 +5,9 @@
   "name": "Parrot Phrases",
   "brand": "Pico",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Use one graphic bird to teach six useful Spanish phrases.",
-  "suitableFor": [
-    "Language learning",
-    "Application"
-  ],
+  "suitableFor": ["Language learning", "Application"],
   "character": "Expressive",
   "traits": {
     "composition": "A slim numbered rail meets a red, blue and yellow exercise board. The beak points straight into the current flashcard.",
@@ -27,11 +24,7 @@
     "Numbered lesson rail",
     "Flip and recall controls"
   ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/112-parrot-phrases/start",
   "states": [
     {
@@ -48,7 +41,7 @@
   "referenceImages": [
     {
       "file": "/previews/112/desktop.jpg",
-      "url": "/previews/112/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/f229bb1a390a631b-desktop.jpg",
       "route": "/preview/112-parrot-phrases/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +55,7 @@
     },
     {
       "file": "/previews/112/mobile.jpg",
-      "url": "/previews/112/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/8dcaebcc8f7f7f6a-mobile.jpg",
       "route": "/preview/112-parrot-phrases/start",
       "viewport": {
         "width": 390,
@@ -76,7 +69,7 @@
     },
     {
       "file": "/previews/112/detail.jpg",
-      "url": "/previews/112/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/119856f718687249-detail.jpg",
       "route": "/preview/112-parrot-phrases/review",
       "viewport": {
         "width": 1440,
@@ -90,7 +83,7 @@
     },
     {
       "file": "/previews/112/full-page.jpg",
-      "url": "/previews/112/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/f229bb1a390a631b-full-page.jpg",
       "route": "/preview/112-parrot-phrases/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +97,7 @@
     }
   ],
   "sourcePath": "src/designs/112-parrot-phrases",
-  "neighbours": [
-    "109",
-    "104"
-  ],
+  "neighbours": ["109", "104"],
   "palette": {
     "page": "#f9f5e7",
     "surface": "#ffffff",
@@ -115,27 +105,15 @@
     "accent": "#ff693a",
     "pop": "#ffe443"
   },
-  "fonts": [
-    "Archivo Black",
-    "DM Sans"
-  ],
+  "fonts": ["Archivo Black", "DM Sans"],
   "brief": "**Purpose.** Use one graphic bird to teach six useful Spanish phrases. Practise Spanish at Pico.\n\n**Composition.** A slim numbered rail meets a red, blue and yellow exercise board. The beak points straight into the current flashcard.\n\n**Illustration and type.** Geometric quarters and semicircles fit edge to edge like wooden puzzle pieces. Use Archivo Black for the display voice and DM Sans for reading.\n\n**Interaction.** Flip translations, move through the deck and revisit any word. The quiz gives immediate corrections and a score after six answers.\n\n**Small screens.** Rearrange the chapter rail horizontally, then stack the bird above the question. Keep the next button close to the card.\n\n**Adaptation.** Let the bird occupy a full tile. Preserve the relationship between numbered lesson rail and flip and recall controls.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Language learning"
-    ],
-    "visitorGoals": [
-      "Practise Spanish"
-    ],
-    "conversionActions": [
-      "Review vocabulary"
-    ],
+    "industries": ["Language learning"],
+    "visitorGoals": ["Practise Spanish"],
+    "conversionActions": ["Review vocabulary"],
     "siteSize": "Application",
-    "interactionTypes": [
-      "Word list",
-      "Quick quiz"
-    ],
+    "interactionTypes": ["Word list", "Quick quiz"],
     "keywords": [
       "Pico",
       "cartoony",

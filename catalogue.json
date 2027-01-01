@@ -15900,7 +15900,7 @@
     "name": "Soda Pop",
     "brand": "Zing!",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Make a drink feel fizzy before the first sip.",
     "suitableFor": [
       "Beverages",
@@ -15940,7 +15940,64 @@
         "label": "Your bag"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/101/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/101/856bcee40360efab-desktop.jpg",
+        "route": "/preview/101-soda-pop/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:ca35f7721fc1c5ed370968023317187dcd00fb8d10a307f1a5d444e09a9fdafb",
+        "sha256": "856bcee40360efab747be79ff9906256f16dfad61b74283f713b5ba8369cf238",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/101/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/101/e92ad5b90845b954-mobile.jpg",
+        "route": "/preview/101-soda-pop/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:ca35f7721fc1c5ed370968023317187dcd00fb8d10a307f1a5d444e09a9fdafb",
+        "sha256": "e92ad5b90845b9543246f804f01c735f89bdb5ba83a09080da0e1f90e2eee7f4",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/101/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/101/1bea5e8f645aa81d-detail.jpg",
+        "route": "/preview/101-soda-pop/mix",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "mix",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:ca35f7721fc1c5ed370968023317187dcd00fb8d10a307f1a5d444e09a9fdafb",
+        "sha256": "1bea5e8f645aa81db2b601bd09724ecfeddd7902ff552797da56c4cba06a2d37",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/101/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/101/c20df1c867e2b7ba-full-page.jpg",
+        "route": "/preview/101-soda-pop/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:ca35f7721fc1c5ed370968023317187dcd00fb8d10a307f1a5d444e09a9fdafb",
+        "sha256": "c20df1c867e2b7bafef4653ad12bdc3fe791928a6a85b91544d714bc37ad2e6b",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/101-soda-pop",
     "neighbours": [
       "108",
@@ -15991,7 +16048,8 @@
       "Keep the can at poster scale",
       "Flavour labels",
       "Six visible packing slots"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/72e68539b3949177bb72eda30f59e377d7818445a0908f95f8481e264836ae7d.zip"
   },
   {
     "schemaVersion": 2,
@@ -16000,7 +16058,7 @@
     "name": "Drift Tank",
     "brand": "Drift Aquarium",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Turn a depth gauge into a guide through an imaginary ocean.",
     "suitableFor": [
       "Aquarium",
@@ -16040,7 +16098,64 @@
         "label": "Dive log"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/102/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/102/583e705f783fc307-desktop.jpg",
+        "route": "/preview/102-drift-tank/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:838adcd9b7a15176f3619ea53b1ebd3b2c1e88d573ff4e084e16aa35e0fbe0a6",
+        "sha256": "583e705f783fc307889ec31fe51ff5168db6e47c45b448dff16c4927d2e6420f",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/102/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/102/71326b5f1cab51c2-mobile.jpg",
+        "route": "/preview/102-drift-tank/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:838adcd9b7a15176f3619ea53b1ebd3b2c1e88d573ff4e084e16aa35e0fbe0a6",
+        "sha256": "71326b5f1cab51c29def56f98009b73685dcd8722e23ad133cedbffcc96266a2",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/102/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/102/9e1c9005eeff514b-detail.jpg",
+        "route": "/preview/102-drift-tank/species",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "species",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:838adcd9b7a15176f3619ea53b1ebd3b2c1e88d573ff4e084e16aa35e0fbe0a6",
+        "sha256": "9e1c9005eeff514bc15224152eb4c0dba9b99488c022f5f47a6a9f8d7398429b",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/102/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/102/ade77941b214bc41-full-page.jpg",
+        "route": "/preview/102-drift-tank/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:838adcd9b7a15176f3619ea53b1ebd3b2c1e88d573ff4e084e16aa35e0fbe0a6",
+        "sha256": "ade77941b214bc414ef7f0b4af95782263e27639d6c5c377c871e2ec5063389f",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/102-drift-tank",
     "neighbours": [
       "107",
@@ -16091,7 +16206,8 @@
       "Draw the depth scale inside the water",
       "Luminous bells",
       "Depth-linked field notes"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/da31a6649f2ae02ed6933fcfec016792fca7a3eefe521c13329e721f0fbc6a0d.zip"
   },
   {
     "schemaVersion": 2,
@@ -16100,7 +16216,7 @@
     "name": "Doodle Parlour",
     "brand": "Longdog Club",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Let a very long dog lead the eye from bath to booking.",
     "suitableFor": [
       "Dog grooming",
@@ -16140,7 +16256,64 @@
         "label": "Visit details"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/103/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/526f114fcad4abb5-desktop.jpg",
+        "route": "/preview/103-doodle-parlour/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:ed2870f10cc02d60ba9c4a527dbe432dc5928a3231b84c9f0414863fe543ee5e",
+        "sha256": "526f114fcad4abb52b50713ca50bac808d73426006196d758567b5fbb5716f9b",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/103/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/71a6a819ec4bbbd0-mobile.jpg",
+        "route": "/preview/103-doodle-parlour/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:ed2870f10cc02d60ba9c4a527dbe432dc5928a3231b84c9f0414863fe543ee5e",
+        "sha256": "71a6a819ec4bbbd0e0def085a3ccb455565d5bca098d53e92ee328fa5f061e44",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/103/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/421088612550e1b9-detail.jpg",
+        "route": "/preview/103-doodle-parlour/book",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "book",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:ed2870f10cc02d60ba9c4a527dbe432dc5928a3231b84c9f0414863fe543ee5e",
+        "sha256": "421088612550e1b955e79873cdae225cdcfc32d9b310c788e0d2d18911ad18a8",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/103/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/103/9c4e5dbbc90cecc9-full-page.jpg",
+        "route": "/preview/103-doodle-parlour/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:ed2870f10cc02d60ba9c4a527dbe432dc5928a3231b84c9f0414863fe543ee5e",
+        "sha256": "9c4e5dbbc90cecc94d2d5a1150f39208c644891a7b345c15cbe98f4ac883d231",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/103-doodle-parlour",
     "neighbours": [
       "101",
@@ -16191,7 +16364,8 @@
       "Retain the wide animal silhouette",
       "Scalloped valance",
       "Service prices"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/d86038a4fc6a8ec9756730297fea426a2f1d9ccbc55b2f70ad271dcc1fa140d4.zip"
   },
   {
     "schemaVersion": 2,
@@ -16200,7 +16374,7 @@
     "name": "Pixel Peaks",
     "brand": "Peak Quest",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Give a walking guide the feel of a pocket adventure cartridge.",
     "suitableFor": [
       "Outdoor recreation",
@@ -16240,7 +16414,64 @@
         "label": "Badge album"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/104/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/104/203b119e6268601f-desktop.jpg",
+        "route": "/preview/104-pixel-peaks/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:545700c9d4660fd4fefbe7b22f9e13ec3f4b4bb88088b392505b18f6563bcea5",
+        "sha256": "203b119e6268601ff7f8b212497812c886adf15870b91ae0170f49ec05f0be14",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/104/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/104/62dba974c6309711-mobile.jpg",
+        "route": "/preview/104-pixel-peaks/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:545700c9d4660fd4fefbe7b22f9e13ec3f4b4bb88088b392505b18f6563bcea5",
+        "sha256": "62dba974c630971177c1a75c6d4965609adc249328fdd35586e7ad4c84ec23d7",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/104/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/104/55fdce8444239b20-detail.jpg",
+        "route": "/preview/104-pixel-peaks/trail",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "trail",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:545700c9d4660fd4fefbe7b22f9e13ec3f4b4bb88088b392505b18f6563bcea5",
+        "sha256": "55fdce8444239b203e3ed20092ef62d38e27b292502265d53b1adee380c24192",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/104/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/104/594c1856be59e3ce-full-page.jpg",
+        "route": "/preview/104-pixel-peaks/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:545700c9d4660fd4fefbe7b22f9e13ec3f4b4bb88088b392505b18f6563bcea5",
+        "sha256": "594c1856be59e3ce05a7eb2d052023b4157d6ce6229ab64307900261897a34d5",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/104-pixel-peaks",
     "neighbours": [
       "109",
@@ -16291,7 +16522,8 @@
       "Keep every pin on its landmark",
       "Stepped terrain",
       "Badge collection"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/e7584a16881fe1517eaa50fb7b89e02e7866729def9e1d9f24ddbb4c7524e778.zip"
   },
   {
     "schemaVersion": 2,
@@ -16300,7 +16532,7 @@
     "name": "Panel Panic",
     "brand": "Panel Panic!",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Make a festival programme read like a superhero strip.",
     "suitableFor": [
       "Festivals",
@@ -16340,7 +16572,64 @@
         "label": "My line-up"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/105/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/d554baeac293fc92-desktop.jpg",
+        "route": "/preview/105-panel-panic/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c4d4463d8b67ef87dc9f0b6b7d83dc7fac2d19f5bf71a711b6c19070240f4a64",
+        "sha256": "d554baeac293fc9249ff2cd8595075ce492ff3355cc78ac865c6ed0e6922b3bd",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/105/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/237e6c22a1bd6a68-mobile.jpg",
+        "route": "/preview/105-panel-panic/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c4d4463d8b67ef87dc9f0b6b7d83dc7fac2d19f5bf71a711b6c19070240f4a64",
+        "sha256": "237e6c22a1bd6a68ee411e9b4e7e9b1963d988d70375010ae9356f5d40046422",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/105/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/1507eaf8a7b01a3a-detail.jpg",
+        "route": "/preview/105-panel-panic/show",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "show",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c4d4463d8b67ef87dc9f0b6b7d83dc7fac2d19f5bf71a711b6c19070240f4a64",
+        "sha256": "1507eaf8a7b01a3a559cc07b005b8cb4bf4b8487617f7cc9015d607ad0f2ba60",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/105/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/9fdb37aa60c4511d-full-page.jpg",
+        "route": "/preview/105-panel-panic/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c4d4463d8b67ef87dc9f0b6b7d83dc7fac2d19f5bf71a711b6c19070240f4a64",
+        "sha256": "9fdb37aa60c4511d4034b72444935973fc4411c4d1eff705bc8ab126a3ac4351",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/105-panel-panic",
     "neighbours": [
       "104",
@@ -16391,7 +16680,8 @@
       "Frame the headliner in ink",
       "Halftone action panel",
       "Chronological strips"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/75457a5846c4cb8bd9ccf7b6b78f511b8b4c3801fc3b64f34ad87b69c838baa0.zip"
   },
   {
     "schemaVersion": 2,
@@ -16400,7 +16690,7 @@
     "name": "Snail Post",
     "brand": "Slow Post",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Turn a short note into a piece of seaside post.",
     "suitableFor": [
       "Stationery",
@@ -16440,7 +16730,64 @@
         "label": "Draft drawer"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/106/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/106/ef749a644f86ce4a-desktop.jpg",
+        "route": "/preview/106-snail-post/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+        "sha256": "ef749a644f86ce4aaa5e9adc393bf6710e84cb5390ec92729a107930b709c83e",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/106/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/106/e71d31f0b3fc1f52-mobile.jpg",
+        "route": "/preview/106-snail-post/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+        "sha256": "e71d31f0b3fc1f52fae39d3c1f29ebb311aafbcaebd9f7c4b66baced7ae68910",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/106/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/106/f33875d321f1b160-detail.jpg",
+        "route": "/preview/106-snail-post/proof",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "proof",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+        "sha256": "f33875d321f1b16017b29c8d92806d4387e45ba09caa24bec968a373b429dc22",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/106/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/106/280597df65808867-full-page.jpg",
+        "route": "/preview/106-snail-post/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:9f5f449495656824b4cb516d0e47f0164c9ac2d77d5127440025ad7d37513635",
+        "sha256": "280597df658088674629bae70467dc73b2aa40b75b85ed616db7956581c824a2",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/106-snail-post",
     "neighbours": [
       "103",
@@ -16491,7 +16838,8 @@
       "Keep the letter itself editable",
       "Air mail border",
       "Handwritten address"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/c500f9ee470f8929e0f31b0c85320077aeae979968562bb5fd0ac7d426d6ebbd.zip"
   },
   {
     "schemaVersion": 2,
@@ -16500,7 +16848,7 @@
     "name": "Orbit Club",
     "brand": "Orbit Club",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Navigate a planetarium programme by orbiting its sun.",
     "suitableFor": [
       "Planetarium",
@@ -16540,7 +16888,64 @@
         "label": "Show pass"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/107/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/81c3af8cc0f7926f-desktop.jpg",
+        "route": "/preview/107-orbit-club/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:7b024375c40a7548ef977ebdc8089c013f943d56ee5182b5c4083f23c06a65f5",
+        "sha256": "81c3af8cc0f7926fa4828ba903781d1dbf21be682aa2f271ee306bf2817287bf",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/107/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/549a7cda02ed39b7-mobile.jpg",
+        "route": "/preview/107-orbit-club/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:7b024375c40a7548ef977ebdc8089c013f943d56ee5182b5c4083f23c06a65f5",
+        "sha256": "549a7cda02ed39b7f164c2a1b62ed326bf94dffb7594e2d7815deada9f14f35d",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/107/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/9c92bc7c4fe0f000-detail.jpg",
+        "route": "/preview/107-orbit-club/seats",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "seats",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:7b024375c40a7548ef977ebdc8089c013f943d56ee5182b5c4083f23c06a65f5",
+        "sha256": "9c92bc7c4fe0f000d1d4ad89517b55ffd94600d471f83c701abf84140e82f025",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/107/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/107/e29943355cfe51b0-full-page.jpg",
+        "route": "/preview/107-orbit-club/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:7b024375c40a7548ef977ebdc8089c013f943d56ee5182b5c4083f23c06a65f5",
+        "sha256": "e29943355cfe51b09551cabf0d3ce196cfe9469f76a21908c4ad076b63de644a",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/107-orbit-club",
     "neighbours": [
       "102",
@@ -16591,7 +16996,8 @@
       "Keep the sun at the centre",
       "Planet buttons",
       "Dome seating diagram"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/487e79e4b4bb14b1bf6151b89212872d6383108dd7a5249afa3fc29a527c9259.zip"
   },
   {
     "schemaVersion": 2,
@@ -16600,7 +17006,7 @@
     "name": "Short Stack",
     "brand": "Dot’s Diner",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Order breakfast straight from a laminated diner menu.",
     "suitableFor": [
       "Restaurant",
@@ -16640,7 +17046,64 @@
         "label": "Guest check"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/108/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/108/c058e52c6e9c3970-desktop.jpg",
+        "route": "/preview/108-short-stack/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c5690390acddfbae11dbc53a43cb26a6a97841a93fd7df2629a38e15ea4e95dc",
+        "sha256": "c058e52c6e9c3970471b50f44a0a2286e332cd6c98127a1a6d596e4ea50b1e8f",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/108/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/108/515ac0e8d480b8f1-mobile.jpg",
+        "route": "/preview/108-short-stack/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c5690390acddfbae11dbc53a43cb26a6a97841a93fd7df2629a38e15ea4e95dc",
+        "sha256": "515ac0e8d480b8f19af77092936dd8169c7e2d70e2546198f25c57f142a07531",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/108/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/108/98271f1c783f84fc-detail.jpg",
+        "route": "/preview/108-short-stack/plate",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "plate",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c5690390acddfbae11dbc53a43cb26a6a97841a93fd7df2629a38e15ea4e95dc",
+        "sha256": "98271f1c783f84fc949eb28379bad58e61e374ecd490c347a3e90f86321e1e91",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/108/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/108/cad461189ea16e7e-full-page.jpg",
+        "route": "/preview/108-short-stack/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c5690390acddfbae11dbc53a43cb26a6a97841a93fd7df2629a38e15ea4e95dc",
+        "sha256": "cad461189ea16e7e4fd6e672982fcef604ac04a929dc32b006e51f2949d4c03d",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/108-short-stack",
     "neighbours": [
       "101",
@@ -16691,7 +17154,8 @@
       "Use a centre fold",
       "Syrup illustration",
       "Ruled guest check"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/e67be71e00ba9de36f2f9c6f0705c3a939e17b3b1a3b82273978618cbb5172d6.zip"
   },
   {
     "schemaVersion": 2,
@@ -16700,7 +17164,7 @@
     "name": "Pond Patrol",
     "brand": "Pond Patrol",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Turn a nature walk into an illustrated collecting sheet.",
     "suitableFor": [
       "Nature education",
@@ -16740,7 +17204,64 @@
         "label": "Sighting book"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/109/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/a586c5e5fa549a0f-desktop.jpg",
+        "route": "/preview/109-pond-patrol/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:397c8df7e611748be90d6c5e7f155ce3efd255ad002f202f2344d28382bfafbe",
+        "sha256": "a586c5e5fa549a0fcd28384c537874b3741e52946de58a9060c62ef2dcc743e2",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/109/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/93481d0fa5e44f4d-mobile.jpg",
+        "route": "/preview/109-pond-patrol/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:397c8df7e611748be90d6c5e7f155ce3efd255ad002f202f2344d28382bfafbe",
+        "sha256": "93481d0fa5e44f4d136844e4fc549011d5338ac4c4a3009b1c64444848267acf",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/109/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/19419dfab0e1dff0-detail.jpg",
+        "route": "/preview/109-pond-patrol/guide",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "guide",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:397c8df7e611748be90d6c5e7f155ce3efd255ad002f202f2344d28382bfafbe",
+        "sha256": "19419dfab0e1dff02b6ebee22fe552498f67e67505118974d93d6484969cc0e3",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/109/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/109/4ec04a85dec9b448-full-page.jpg",
+        "route": "/preview/109-pond-patrol/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:397c8df7e611748be90d6c5e7f155ce3efd255ad002f202f2344d28382bfafbe",
+        "sha256": "4ec04a85dec9b4482a6d6106b10239f3888812df366fb158d986babb486f1ed5",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/109-pond-patrol",
     "neighbours": [
       "104",
@@ -16791,7 +17312,8 @@
       "Make the animals the index",
       "Stamp grid",
       "Handwritten clues"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/0a2b5627854eff1546d855057c275503c0ad248556daf5bdbba339fc5f05b89e.zip"
   },
   {
     "schemaVersion": 2,
@@ -16800,7 +17322,7 @@
     "name": "Mallow Maker",
     "brand": "Odd Bods",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Build a mascot by snapping together its expression, fur and headgear.",
     "suitableFor": [
       "Toys",
@@ -16840,7 +17362,64 @@
         "label": "Toy shelf"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/110/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/4a8f09aa9bd3fdf8-desktop.jpg",
+        "route": "/preview/110-mallow-maker/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:3f9059f821ca21c0c545536d35b6fb458cb1284969bee05da9d7942369b75cb7",
+        "sha256": "4a8f09aa9bd3fdf8fd8f2eb3f676b623c852ea1728ff237c3d7184b074d2fcb4",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/110/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/1077f78b3232c9ce-mobile.jpg",
+        "route": "/preview/110-mallow-maker/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:3f9059f821ca21c0c545536d35b6fb458cb1284969bee05da9d7942369b75cb7",
+        "sha256": "1077f78b3232c9ce9cf97527614ed75c66218ae09f627c2ea43d5072cd71fce7",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/110/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/9a4b3b09904c9ae8-detail.jpg",
+        "route": "/preview/110-mallow-maker/tag",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "tag",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:3f9059f821ca21c0c545536d35b6fb458cb1284969bee05da9d7942369b75cb7",
+        "sha256": "9a4b3b09904c9ae85afaf32b8ef92665e56a6aa4bb55dba4322c22f5c8757480",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/110/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/4a8f09aa9bd3fdf8-full-page.jpg",
+        "route": "/preview/110-mallow-maker/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:3f9059f821ca21c0c545536d35b6fb458cb1284969bee05da9d7942369b75cb7",
+        "sha256": "4a8f09aa9bd3fdf8fd8f2eb3f676b623c852ea1728ff237c3d7184b074d2fcb4",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/110-mallow-maker",
     "neighbours": [
       "109",
@@ -16891,7 +17470,8 @@
       "Keep a bold white cut line",
       "Face variations",
       "Miniature saved toys"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/d81b1b10f4910ddd2b1b5c7ab12a14967074a6233756c2fb22742a320a6ead41.zip"
   },
   {
     "schemaVersion": 2,
@@ -16900,7 +17480,7 @@
     "name": "Moonlit Tales",
     "brand": "Little Lantern",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Make the landscape carry a bedtime story from dusk to dawn.",
     "suitableFor": [
       "Children’s books",
@@ -16940,7 +17520,64 @@
         "label": "Chapter index"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/111/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/44ecccad0eab616b-desktop.jpg",
+        "route": "/preview/111-moonlit-tales/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c6be1d92097ecebb74c0d48adc43212d81f6eee7fe6c19ffbc699f33bba4c6a0",
+        "sha256": "44ecccad0eab616b12e39bf923e1425e59005e2daf591e7afd8c5cce44e1d88a",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/111/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/e472c63c34b9510c-mobile.jpg",
+        "route": "/preview/111-moonlit-tales/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c6be1d92097ecebb74c0d48adc43212d81f6eee7fe6c19ffbc699f33bba4c6a0",
+        "sha256": "e472c63c34b9510cab2bd611b96937be73cf312fb818c99e70fc9514fcddd02d",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/111/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/cdb1613deabacb86-detail.jpg",
+        "route": "/preview/111-moonlit-tales/read",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "read",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c6be1d92097ecebb74c0d48adc43212d81f6eee7fe6c19ffbc699f33bba4c6a0",
+        "sha256": "cdb1613deabacb865725fa35c7ab644ff565f87cd151a829069fe740efe87498",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/111/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/5d39ebf38a31f1c6-full-page.jpg",
+        "route": "/preview/111-moonlit-tales/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:c6be1d92097ecebb74c0d48adc43212d81f6eee7fe6c19ffbc699f33bba4c6a0",
+        "sha256": "5d39ebf38a31f1c61ddc7911e113d5eb57352b1d178b279bdf3e2e071463be47",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/111-moonlit-tales",
     "neighbours": [
       "106",
@@ -16991,7 +17628,8 @@
       "Leave breathing room in the sky",
       "Changing horizon",
       "Chapter bookmarks"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/00a5e462c274b84d0b8ce5602388c82084df8763d13cd378885b00127deb1381.zip"
   },
   {
     "schemaVersion": 2,
@@ -17000,7 +17638,7 @@
     "name": "Parrot Phrases",
     "brand": "Pico",
     "family": "Cartoon & illustration",
-    "status": "needs-review",
+    "status": "ready",
     "thesis": "Use one graphic bird to teach six useful Spanish phrases.",
     "suitableFor": [
       "Language learning",
@@ -17040,7 +17678,64 @@
         "label": "Quick quiz"
       }
     ],
-    "referenceImages": [],
+    "referenceImages": [
+      {
+        "file": "/previews/112/desktop.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/f229bb1a390a631b-desktop.jpg",
+        "route": "/preview/112-parrot-phrases/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+        "sha256": "f229bb1a390a631bf0f3e2a07d45a914eead4826606b840caad8d2ab236c9da9",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/112/mobile.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/8dcaebcc8f7f7f6a-mobile.jpg",
+        "route": "/preview/112-parrot-phrases/start",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+        "sha256": "8dcaebcc8f7f7f6a05ddea0b5816ef74c0a46b2daf2577b99598d570ffda9b62",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/112/detail.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/119856f718687249-detail.jpg",
+        "route": "/preview/112-parrot-phrases/review",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "review",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+        "sha256": "119856f71868724926682c4e13ca69f4e24d5d19df164d4e1961f1e0c0b047df",
+        "fullPage": false
+      },
+      {
+        "file": "/previews/112/full-page.jpg",
+        "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/112/f229bb1a390a631b-full-page.jpg",
+        "route": "/preview/112-parrot-phrases/start",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "state": "start",
+        "fixture": "deterministic-2026-11-v1",
+        "sourceRevision": "sha256:512cd5312c50015a75bfe007c1536950df7ab3d9d5692e70b07de80c43635460",
+        "sha256": "f229bb1a390a631bf0f3e2a07d45a914eead4826606b840caad8d2ab236c9da9",
+        "fullPage": true
+      }
+    ],
     "sourcePath": "src/designs/112-parrot-phrases",
     "neighbours": [
       "109",
@@ -17091,6 +17786,7 @@
       "Let the bird occupy a full tile",
       "Numbered lesson rail",
       "Flip and recall controls"
-    ]
+    ],
+    "downloadUrl": "https://drewwalsh-frontend-media.t3.tigrisfiles.io/objects/91c9c618270178fd1ec114704833eefd81e0542dd7d6c8784de45a175caf219f.zip"
   }
 ]

@@ -5,12 +5,9 @@
   "name": "Drift Tank",
   "brand": "Drift Aquarium",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Turn a depth gauge into a guide through an imaginary ocean.",
-  "suitableFor": [
-    "Aquarium",
-    "Exhibition"
-  ],
+  "suitableFor": ["Aquarium", "Exhibition"],
   "character": "Expressive",
   "traits": {
     "composition": "A vertical sounding line flanks a full-width tank. Floating jellyfish surround a field label, with a specimen index below the water.",
@@ -27,11 +24,7 @@
     "Luminous bells",
     "Depth-linked field notes"
   ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/102-drift-tank/start",
   "states": [
     {
@@ -48,7 +41,7 @@
   "referenceImages": [
     {
       "file": "/previews/102/desktop.jpg",
-      "url": "/previews/102/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/102/583e705f783fc307-desktop.jpg",
       "route": "/preview/102-drift-tank/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +55,7 @@
     },
     {
       "file": "/previews/102/mobile.jpg",
-      "url": "/previews/102/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/102/71326b5f1cab51c2-mobile.jpg",
       "route": "/preview/102-drift-tank/start",
       "viewport": {
         "width": 390,
@@ -76,7 +69,7 @@
     },
     {
       "file": "/previews/102/detail.jpg",
-      "url": "/previews/102/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/102/9e1c9005eeff514b-detail.jpg",
       "route": "/preview/102-drift-tank/species",
       "viewport": {
         "width": 1440,
@@ -90,7 +83,7 @@
     },
     {
       "file": "/previews/102/full-page.jpg",
-      "url": "/previews/102/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/102/ade77941b214bc41-full-page.jpg",
       "route": "/preview/102-drift-tank/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +97,7 @@
     }
   ],
   "sourcePath": "src/designs/102-drift-tank",
-  "neighbours": [
-    "107",
-    "109"
-  ],
+  "neighbours": ["107", "109"],
   "palette": {
     "page": "#052044",
     "surface": "#113764",
@@ -115,27 +105,15 @@
     "accent": "#60f5eb",
     "pop": "#fe97d8"
   },
-  "fonts": [
-    "Space Grotesk",
-    "DM Sans"
-  ],
+  "fonts": ["Space Grotesk", "DM Sans"],
   "brief": "**Purpose.** Turn a depth gauge into a guide through an imaginary ocean. Explore marine life at Drift Aquarium.\n\n**Composition.** A vertical sounding line flanks a full-width tank. Floating jellyfish surround a field label, with a specimen index below the water.\n\n**Illustration and type.** Luminous translucent bells and curling ribbons sit in shafts of turquoise light. Use Space Grotesk for the display voice and DM Sans for reading.\n\n**Interaction.** Change depth to reveal a new species. Inspect its feeding habits and pin it to a persistent dive log.\n\n**Small screens.** The sounding line folds across the top. The label sits below the creatures with generous room for fingers.\n\n**Adaptation.** Draw the depth scale inside the water. Preserve the relationship between luminous bells and depth-linked field notes.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Aquarium"
-    ],
-    "visitorGoals": [
-      "Explore marine life"
-    ],
-    "conversionActions": [
-      "Save a sighting"
-    ],
+    "industries": ["Aquarium"],
+    "visitorGoals": ["Explore marine life"],
+    "conversionActions": ["Save a sighting"],
     "siteSize": "Exhibition",
-    "interactionTypes": [
-      "Species guide",
-      "Dive log"
-    ],
+    "interactionTypes": ["Species guide", "Dive log"],
     "keywords": [
       "Drift Aquarium",
       "cartoony",

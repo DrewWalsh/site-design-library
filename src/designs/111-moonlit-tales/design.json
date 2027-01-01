@@ -5,12 +5,9 @@
   "name": "Moonlit Tales",
   "brand": "Little Lantern",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Make the landscape carry a bedtime story from dusk to dawn.",
-  "suitableFor": [
-    "Children’s books",
-    "Story reader"
-  ],
+  "suitableFor": ["Children’s books", "Story reader"],
   "character": "Expressive",
   "traits": {
     "composition": "An open sky leaves space for a centred title above a sleeping fox. Chapter links follow the contours of the valley.",
@@ -22,16 +19,8 @@
     "motion": "Minimal"
   },
   "effort": "High",
-  "definingFeatures": [
-    "Leave breathing room in the sky",
-    "Changing horizon",
-    "Chapter bookmarks"
-  ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "definingFeatures": ["Leave breathing room in the sky", "Changing horizon", "Chapter bookmarks"],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/111-moonlit-tales/start",
   "states": [
     {
@@ -48,7 +37,7 @@
   "referenceImages": [
     {
       "file": "/previews/111/desktop.jpg",
-      "url": "/previews/111/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/44ecccad0eab616b-desktop.jpg",
       "route": "/preview/111-moonlit-tales/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +51,7 @@
     },
     {
       "file": "/previews/111/mobile.jpg",
-      "url": "/previews/111/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/e472c63c34b9510c-mobile.jpg",
       "route": "/preview/111-moonlit-tales/start",
       "viewport": {
         "width": 390,
@@ -76,7 +65,7 @@
     },
     {
       "file": "/previews/111/detail.jpg",
-      "url": "/previews/111/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/cdb1613deabacb86-detail.jpg",
       "route": "/preview/111-moonlit-tales/read",
       "viewport": {
         "width": 1440,
@@ -90,7 +79,7 @@
     },
     {
       "file": "/previews/111/full-page.jpg",
-      "url": "/previews/111/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/111/5d39ebf38a31f1c6-full-page.jpg",
       "route": "/preview/111-moonlit-tales/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +93,7 @@
     }
   ],
   "sourcePath": "src/designs/111-moonlit-tales",
-  "neighbours": [
-    "106",
-    "102"
-  ],
+  "neighbours": ["106", "102"],
   "palette": {
     "page": "#1e214c",
     "surface": "#323467",
@@ -115,27 +101,15 @@
     "accent": "#ffdb87",
     "pop": "#ffa06c"
   },
-  "fonts": [
-    "Libre Baskerville",
-    "DM Sans"
-  ],
+  "fonts": ["Libre Baskerville", "DM Sans"],
   "brief": "**Purpose.** Make the landscape carry a bedtime story from dusk to dawn. Read a bedtime story at Little Lantern.\n\n**Composition.** An open sky leaves space for a centred title above a sleeping fox. Chapter links follow the contours of the valley.\n\n**Illustration and type.** Layered purple hills, golden sparks and a curling tail create a quiet paper theatre. Use Libre Baskerville for the display voice and DM Sans for reading.\n\n**Interaction.** Read three short chapters, change text size and bookmark a favourite page. The sky brightens with the story.\n\n**Small screens.** Keep the fox and crescent in frame and place the title in a separate band above the valley.\n\n**Adaptation.** Leave breathing room in the sky. Preserve the relationship between changing horizon and chapter bookmarks.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Children’s books"
-    ],
-    "visitorGoals": [
-      "Read a bedtime story"
-    ],
-    "conversionActions": [
-      "Bookmark a page"
-    ],
+    "industries": ["Children’s books"],
+    "visitorGoals": ["Read a bedtime story"],
+    "conversionActions": ["Bookmark a page"],
     "siteSize": "Story reader",
-    "interactionTypes": [
-      "Story reader",
-      "Chapter index"
-    ],
+    "interactionTypes": ["Story reader", "Chapter index"],
     "keywords": [
       "Little Lantern",
       "cartoony",
@@ -149,9 +123,5 @@
       "Chapter bookmarks"
     ]
   },
-  "patterns": [
-    "Leave breathing room in the sky",
-    "Changing horizon",
-    "Chapter bookmarks"
-  ]
+  "patterns": ["Leave breathing room in the sky", "Changing horizon", "Chapter bookmarks"]
 }

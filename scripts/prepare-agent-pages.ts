@@ -61,7 +61,7 @@ function publish(route: string, title: string, description: string, content: str
   fs.writeFileSync(destination, html);
 }
 const card = (d: any) =>
-  `<article><h2>${link(`/designs/${d.id}-${d.slug}`, `${d.id} ${d.name}`)}</h2><p>${escape(d.thesis)}</p><p>${escape(d.discovery.industries.join(' · '))}</p><p>${d.downloadUrl ? link(d.downloadUrl, 'Download design ZIP') + ' · ' : ''}${link(`/references/${d.id}-${d.slug}/DESIGN.md`, 'Read specification')}</p></article>`;
+  `<article><h2>${link(`/designs/${d.id}-${d.slug}`, `${d.id} ${d.name}`)}</h2><p>${escape(d.thesis)}</p><p>${escape(d.discovery.industries.join(' · '))}</p><p>${link(d.downloadUrl, 'Download design ZIP')} · ${link(`/references/${d.id}-${d.slug}/DESIGN.md`, 'Read specification')}</p></article>`;
 publish(
   '/',
   'Design Library — ' + designs.length + ' ways to make a website',
@@ -78,7 +78,7 @@ for (const d of designs) {
     `/designs/${d.id}-${d.slug}`,
     `${d.id} ${d.name} — Design Library`,
     d.thesis,
-    `<p>Design reference ${d.id} · ${escape(d.family)}</p><h1>${escape(d.name)}</h1><p>${escape(d.thesis)}</p><p>${d.downloadUrl ? link(d.downloadUrl, 'Download design ZIP') + ' · ' : ''}${link(d.entryRoute, 'Open interactive specimen')}</p>${d.referenceImages[0] ? `<figure><img src="${escape(d.referenceImages[0].url)}" width="1440" height="1000" alt="${escape(d.name)} desktop reference" /></figure>` : ''}<h2>Design specification</h2>${paragraphs}<h2>Files for a coding model</h2><ul>${['DESIGN.md', 'design.json', 'tokens.css', 'Demo.vue'].map((file) => `<li>${link(`${reference}/${file}`, file)}</li>`).join('')}<li>${link(`/previews/${d.id}/capture.json`, 'Screenshot provenance')}</li></ul>${d.referenceImages.length ? '<h2>Reference images</h2>' : ''}<ul>${d.referenceImages.map((r: any) => `<li>${link(r.url, `${r.fullPage ? 'Full page' : r.viewport.width === 390 ? 'Phone' : r.state === 'start' ? 'Desktop' : 'Supporting state'} — ${r.viewport.width} × ${r.viewport.height} viewport`)}</li>`).join('')}</ul><h2>Supporting routes</h2><ul>${d.states.map((s: any) => `<li>${link(s.route, s.label)}</li>`).join('')}</ul><h2>Reuse</h2><p>Use and adapt the original code and specifications for personal or commercial work under MIT. Keep applicable font and photo notices.${d.downloadUrl ? ' The ZIP includes the complete runnable reference and its local assets.' : ''}</p><p>${link('/THIRD_PARTY.md', 'Asset notices')} · ${link('/AGENT_WORKFLOW.md', 'Agent instructions')}</p>`,
+    `<p>Design reference ${d.id} · ${escape(d.family)}</p><h1>${escape(d.name)}</h1><p>${escape(d.thesis)}</p><p>${link(d.downloadUrl, 'Download design ZIP')} · ${link(d.entryRoute, 'Open interactive specimen')}</p>${d.referenceImages[0] ? `<figure><img src="${escape(d.referenceImages[0].url)}" width="1440" height="1000" alt="${escape(d.name)} desktop reference" /></figure>` : ''}<h2>Design specification</h2>${paragraphs}<h2>Files for a coding model</h2><ul>${['DESIGN.md', 'design.json', 'tokens.css', 'Demo.vue'].map((file) => `<li>${link(`${reference}/${file}`, file)}</li>`).join('')}<li>${link(`/previews/${d.id}/capture.json`, 'Screenshot provenance')}</li></ul><h2>Reference images</h2><ul>${d.referenceImages.map((r: any) => `<li>${link(r.url, `${r.fullPage ? 'Full page' : r.viewport.width === 390 ? 'Phone' : r.state === 'start' ? 'Desktop' : 'Supporting state'} — ${r.viewport.width} × ${r.viewport.height} viewport`)}</li>`).join('')}</ul><h2>Supporting routes</h2><ul>${d.states.map((s: any) => `<li>${link(s.route, s.label)}</li>`).join('')}</ul><h2>Reuse</h2><p>Use and adapt the original code and specifications for personal or commercial work under MIT. Keep applicable font and photo notices. The ZIP includes the complete runnable reference and its local assets.</p><p>${link('/THIRD_PARTY.md', 'Asset notices')} · ${link('/AGENT_WORKFLOW.md', 'Agent instructions')}</p>`,
     d,
   );
 }
@@ -95,7 +95,7 @@ fs.writeFileSync(
     designs
       .map(
         (d: any) =>
-          `- [${d.id} ${d.name}](${site}/designs/${d.id}-${d.slug}): ${d.thesis}\n  Specification: ${site}/references/${d.id}-${d.slug}/DESIGN.md${d.downloadUrl ? '\n  ZIP: ' + d.downloadUrl : ''}`,
+          `- [${d.id} ${d.name}](${site}/designs/${d.id}-${d.slug}): ${d.thesis}\n  Specification: ${site}/references/${d.id}-${d.slug}/DESIGN.md\n  ZIP: ${d.downloadUrl}`,
       )
       .join('\n\n') +
     '\n',
@@ -106,7 +106,7 @@ fs.writeFileSync(
     designs
       .map(
         (d: any) =>
-          `## ${d.id} ${d.name}\n\n${d.brief}\n\nLive: ${site}${d.entryRoute}\nFiles: ${site}/references/${d.id}-${d.slug}/design.json${d.downloadUrl ? '\nDownload: ' + d.downloadUrl : ''}`,
+          `## ${d.id} ${d.name}\n\n${d.brief}\n\nLive: ${site}${d.entryRoute}\nFiles: ${site}/references/${d.id}-${d.slug}/design.json\nDownload: ${d.downloadUrl}`,
       )
       .join('\n\n') +
     '\n',

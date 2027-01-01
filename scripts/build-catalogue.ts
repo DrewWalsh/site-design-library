@@ -146,7 +146,7 @@ const catalogue = directories.map((dir) => {
       throw new Error(dir + ': missing or stale verified Tigris download');
     record.downloadUrl = download.url;
   }
-  // A clean checkout has no local JPEGs. Use live previews until Tigris verification.
+  // Keep unpublished local captures out of the public catalogue.
   if (!prepareDownloads && record.status !== 'ready' && process.env.VITE_LOCAL_REFERENCES !== '1')
     record.referenceImages = record.referenceImages.filter((ref: { url: string }) =>
       ref.url.startsWith('https://'),

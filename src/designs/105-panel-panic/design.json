@@ -5,12 +5,9 @@
   "name": "Panel Panic",
   "brand": "Panel Panic!",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Make a festival programme read like a superhero strip.",
-  "suitableFor": [
-    "Festivals",
-    "Event site"
-  ],
+  "suitableFor": ["Festivals", "Event site"],
   "character": "Expressive",
   "traits": {
     "composition": "A shouting masthead tops an asymmetric grid. A towering robot panel shares a gutter with short event strips and a tear-off schedule.",
@@ -27,11 +24,7 @@
     "Halftone action panel",
     "Chronological strips"
   ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/105-panel-panic/start",
   "states": [
     {
@@ -48,7 +41,7 @@
   "referenceImages": [
     {
       "file": "/previews/105/desktop.jpg",
-      "url": "/previews/105/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/d554baeac293fc92-desktop.jpg",
       "route": "/preview/105-panel-panic/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +55,7 @@
     },
     {
       "file": "/previews/105/mobile.jpg",
-      "url": "/previews/105/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/237e6c22a1bd6a68-mobile.jpg",
       "route": "/preview/105-panel-panic/start",
       "viewport": {
         "width": 390,
@@ -76,7 +69,7 @@
     },
     {
       "file": "/previews/105/detail.jpg",
-      "url": "/previews/105/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/1507eaf8a7b01a3a-detail.jpg",
       "route": "/preview/105-panel-panic/show",
       "viewport": {
         "width": 1440,
@@ -90,7 +83,7 @@
     },
     {
       "file": "/previews/105/full-page.jpg",
-      "url": "/previews/105/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/105/9fdb37aa60c4511d-full-page.jpg",
       "route": "/preview/105-panel-panic/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +97,7 @@
     }
   ],
   "sourcePath": "src/designs/105-panel-panic",
-  "neighbours": [
-    "104",
-    "110"
-  ],
+  "neighbours": ["104", "110"],
   "palette": {
     "page": "#fff5d5",
     "surface": "#ffe32d",
@@ -115,27 +105,15 @@
     "accent": "#ff564e",
     "pop": "#63ccfd"
   },
-  "fonts": [
-    "Bebas Neue",
-    "DM Sans"
-  ],
+  "fonts": ["Bebas Neue", "DM Sans"],
   "brief": "**Purpose.** Make a festival programme read like a superhero strip. Explore the programme at Panel Panic!.\n\n**Composition.** A shouting masthead tops an asymmetric grid. A towering robot panel shares a gutter with short event strips and a tear-off schedule.\n\n**Illustration and type.** Halftone red dots, slanting impact lines and heavy black rules give each panel a different volume. Use Bebas Neue for the display voice and DM Sans for reading.\n\n**Interaction.** Open a session to see its artist and room. Star workshops and remove them from a personal running order.\n\n**Small screens.** Stack the robot over the time strips and keep the times in their own column.\n\n**Adaptation.** Frame the headliner in ink. Preserve the relationship between halftone action panel and chronological strips.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Festivals"
-    ],
-    "visitorGoals": [
-      "Explore the programme"
-    ],
-    "conversionActions": [
-      "Save a session"
-    ],
+    "industries": ["Festivals"],
+    "visitorGoals": ["Explore the programme"],
+    "conversionActions": ["Save a session"],
     "siteSize": "Event site",
-    "interactionTypes": [
-      "Session details",
-      "My line-up"
-    ],
+    "interactionTypes": ["Session details", "My line-up"],
     "keywords": [
       "Panel Panic!",
       "cartoony",
@@ -149,9 +127,5 @@
       "Chronological strips"
     ]
   },
-  "patterns": [
-    "Frame the headliner in ink",
-    "Halftone action panel",
-    "Chronological strips"
-  ]
+  "patterns": ["Frame the headliner in ink", "Halftone action panel", "Chronological strips"]
 }

@@ -5,12 +5,9 @@
   "name": "Mallow Maker",
   "brand": "Odd Bods",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Build a mascot by snapping together its expression, fur and headgear.",
-  "suitableFor": [
-    "Toys",
-    "Configurator"
-  ],
+  "suitableFor": ["Toys", "Configurator"],
   "character": "Expressive",
   "traits": {
     "composition": "A central die-cut character sticker sits between two vertical tool trays. The shelf opens as a row of miniature toys.",
@@ -22,16 +19,8 @@
     "motion": "Minimal"
   },
   "effort": "High",
-  "definingFeatures": [
-    "Keep a bold white cut line",
-    "Face variations",
-    "Miniature saved toys"
-  ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "definingFeatures": ["Keep a bold white cut line", "Face variations", "Miniature saved toys"],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/110-mallow-maker/start",
   "states": [
     {
@@ -48,7 +37,7 @@
   "referenceImages": [
     {
       "file": "/previews/110/desktop.jpg",
-      "url": "/previews/110/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/4a8f09aa9bd3fdf8-desktop.jpg",
       "route": "/preview/110-mallow-maker/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +51,7 @@
     },
     {
       "file": "/previews/110/mobile.jpg",
-      "url": "/previews/110/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/1077f78b3232c9ce-mobile.jpg",
       "route": "/preview/110-mallow-maker/start",
       "viewport": {
         "width": 390,
@@ -76,7 +65,7 @@
     },
     {
       "file": "/previews/110/detail.jpg",
-      "url": "/previews/110/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/9a4b3b09904c9ae8-detail.jpg",
       "route": "/preview/110-mallow-maker/tag",
       "viewport": {
         "width": 1440,
@@ -90,7 +79,7 @@
     },
     {
       "file": "/previews/110/full-page.jpg",
-      "url": "/previews/110/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/4a8f09aa9bd3fdf8-full-page.jpg",
       "route": "/preview/110-mallow-maker/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +93,7 @@
     }
   ],
   "sourcePath": "src/designs/110-mallow-maker",
-  "neighbours": [
-    "109",
-    "101"
-  ],
+  "neighbours": ["109", "101"],
   "palette": {
     "page": "#c2adff",
     "surface": "#fffaf1",
@@ -115,27 +101,15 @@
     "accent": "#b7fa76",
     "pop": "#ff94bb"
   },
-  "fonts": [
-    "Archivo Black",
-    "Space Grotesk"
-  ],
+  "fonts": ["Archivo Black", "Space Grotesk"],
   "brief": "**Purpose.** Build a mascot by snapping together its expression, fur and headgear. Design a character at Odd Bods.\n\n**Composition.** A central die-cut character sticker sits between two vertical tool trays. The shelf opens as a row of miniature toys.\n\n**Illustration and type.** White vinyl edges and deep violet shadows keep the creature separate from a lilac dot screen. Use Archivo Black for the display voice and Space Grotesk for reading.\n\n**Interaction.** Pick fur, eyes and headgear. Sign a name tag to add the toy to the shelf, where any saved character can be edited as a new copy.\n\n**Small screens.** Lift the character above both tool trays. Keep the colour controls in a single row.\n\n**Adaptation.** Keep a bold white cut line. Preserve the relationship between face variations and miniature saved toys.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Toys"
-    ],
-    "visitorGoals": [
-      "Design a character"
-    ],
-    "conversionActions": [
-      "Save a toy"
-    ],
+    "industries": ["Toys"],
+    "visitorGoals": ["Design a character"],
+    "conversionActions": ["Save a toy"],
     "siteSize": "Configurator",
-    "interactionTypes": [
-      "Name tag",
-      "Toy shelf"
-    ],
+    "interactionTypes": ["Name tag", "Toy shelf"],
     "keywords": [
       "Odd Bods",
       "cartoony",
@@ -149,9 +123,5 @@
       "Miniature saved toys"
     ]
   },
-  "patterns": [
-    "Keep a bold white cut line",
-    "Face variations",
-    "Miniature saved toys"
-  ]
+  "patterns": ["Keep a bold white cut line", "Face variations", "Miniature saved toys"]
 }

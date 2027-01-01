@@ -5,12 +5,9 @@
   "name": "Snail Post",
   "brand": "Slow Post",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Turn a short note into a piece of seaside post.",
-  "suitableFor": [
-    "Stationery",
-    "Creative tool"
-  ],
+  "suitableFor": ["Stationery", "Creative tool"],
   "character": "Expressive",
   "traits": {
     "composition": "A tilted, striped postcard lies across a mint cutting mat. The left half carries an illustrated stamp and the right half is ruled for writing.",
@@ -22,16 +19,8 @@
     "motion": "Minimal"
   },
   "effort": "High",
-  "definingFeatures": [
-    "Keep the letter itself editable",
-    "Air mail border",
-    "Handwritten address"
-  ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "definingFeatures": ["Keep the letter itself editable", "Air mail border", "Handwritten address"],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/106-snail-post/start",
   "states": [
     {
@@ -48,7 +37,7 @@
   "referenceImages": [
     {
       "file": "/previews/106/desktop.jpg",
-      "url": "/previews/106/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/106/ef749a644f86ce4a-desktop.jpg",
       "route": "/preview/106-snail-post/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +51,7 @@
     },
     {
       "file": "/previews/106/mobile.jpg",
-      "url": "/previews/106/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/106/e71d31f0b3fc1f52-mobile.jpg",
       "route": "/preview/106-snail-post/start",
       "viewport": {
         "width": 390,
@@ -76,7 +65,7 @@
     },
     {
       "file": "/previews/106/detail.jpg",
-      "url": "/previews/106/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/106/f33875d321f1b160-detail.jpg",
       "route": "/preview/106-snail-post/proof",
       "viewport": {
         "width": 1440,
@@ -90,7 +79,7 @@
     },
     {
       "file": "/previews/106/full-page.jpg",
-      "url": "/previews/106/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/106/280597df65808867-full-page.jpg",
       "route": "/preview/106-snail-post/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +93,7 @@
     }
   ],
   "sourcePath": "src/designs/106-snail-post",
-  "neighbours": [
-    "103",
-    "111"
-  ],
+  "neighbours": ["103", "111"],
   "palette": {
     "page": "#9cdaca",
     "surface": "#fffbe5",
@@ -115,27 +101,15 @@
     "accent": "#e74739",
     "pop": "#f9c667"
   },
-  "fonts": [
-    "Caveat",
-    "DM Sans"
-  ],
+  "fonts": ["Caveat", "DM Sans"],
   "brief": "**Purpose.** Turn a short note into a piece of seaside post. Write a postcard at Slow Post.\n\n**Composition.** A tilted, striped postcard lies across a mint cutting mat. The left half carries an illustrated stamp and the right half is ruled for writing.\n\n**Illustration and type.** Hand lettering, air mail stripes and a spiral shell do the work of a stationery brand. Use Caveat for the display voice and DM Sans for reading.\n\n**Interaction.** Write a message and change the shell ink. Proof the card before filing a copy. Reopen a saved note to customise it.\n\n**Small screens.** Unfold the postcard vertically. Keep writing lines large and all three inks labelled.\n\n**Adaptation.** Keep the letter itself editable. Preserve the relationship between air mail border and handwritten address.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Stationery"
-    ],
-    "visitorGoals": [
-      "Write a postcard"
-    ],
-    "conversionActions": [
-      "Save a draft"
-    ],
+    "industries": ["Stationery"],
+    "visitorGoals": ["Write a postcard"],
+    "conversionActions": ["Save a draft"],
     "siteSize": "Creative tool",
-    "interactionTypes": [
-      "Print preview",
-      "Draft drawer"
-    ],
+    "interactionTypes": ["Print preview", "Draft drawer"],
     "keywords": [
       "Slow Post",
       "cartoony",
@@ -149,9 +123,5 @@
       "Handwritten address"
     ]
   },
-  "patterns": [
-    "Keep the letter itself editable",
-    "Air mail border",
-    "Handwritten address"
-  ]
+  "patterns": ["Keep the letter itself editable", "Air mail border", "Handwritten address"]
 }

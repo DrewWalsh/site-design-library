@@ -5,12 +5,9 @@
   "name": "Pixel Peaks",
   "brand": "Peak Quest",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Give a walking guide the feel of a pocket adventure cartridge.",
-  "suitableFor": [
-    "Outdoor recreation",
-    "Interactive map"
-  ],
+  "suitableFor": ["Outdoor recreation", "Interactive map"],
   "character": "Expressive",
   "traits": {
     "composition": "A landscape fills a framed console. Numbered markers lead to a route readout and an album of summit badges.",
@@ -22,16 +19,8 @@
     "motion": "Minimal"
   },
   "effort": "High",
-  "definingFeatures": [
-    "Keep every pin on its landmark",
-    "Stepped terrain",
-    "Badge collection"
-  ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "definingFeatures": ["Keep every pin on its landmark", "Stepped terrain", "Badge collection"],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/104-pixel-peaks/start",
   "states": [
     {
@@ -48,7 +37,7 @@
   "referenceImages": [
     {
       "file": "/previews/104/desktop.jpg",
-      "url": "/previews/104/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/104/203b119e6268601f-desktop.jpg",
       "route": "/preview/104-pixel-peaks/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +51,7 @@
     },
     {
       "file": "/previews/104/mobile.jpg",
-      "url": "/previews/104/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/104/62dba974c6309711-mobile.jpg",
       "route": "/preview/104-pixel-peaks/start",
       "viewport": {
         "width": 390,
@@ -76,7 +65,7 @@
     },
     {
       "file": "/previews/104/detail.jpg",
-      "url": "/previews/104/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/104/55fdce8444239b20-detail.jpg",
       "route": "/preview/104-pixel-peaks/trail",
       "viewport": {
         "width": 1440,
@@ -90,7 +79,7 @@
     },
     {
       "file": "/previews/104/full-page.jpg",
-      "url": "/previews/104/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/104/594c1856be59e3ce-full-page.jpg",
       "route": "/preview/104-pixel-peaks/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +93,7 @@
     }
   ],
   "sourcePath": "src/designs/104-pixel-peaks",
-  "neighbours": [
-    "109",
-    "107"
-  ],
+  "neighbours": ["109", "107"],
   "palette": {
     "page": "#17352e",
     "surface": "#fff4cc",
@@ -115,27 +101,15 @@
     "accent": "#ffd457",
     "pop": "#92eda6"
   },
-  "fonts": [
-    "Press Start 2P",
-    "IBM Plex Mono"
-  ],
+  "fonts": ["Press Start 2P", "IBM Plex Mono"],
   "brief": "**Purpose.** Give a walking guide the feel of a pocket adventure cartridge. Plan a walk at Peak Quest.\n\n**Composition.** A landscape fills a framed console. Numbered markers lead to a route readout and an album of summit badges.\n\n**Illustration and type.** Stepped snow caps and blocky pine forests rise from a chunky green map. Use a bright yellow cursor. Use Press Start 2P for the display voice and IBM Plex Mono for reading.\n\n**Interaction.** Select a landmark with a numbered pin or route row. Read directions and toggle a completion badge.\n\n**Small screens.** Keep markers anchored to the map percentages and let walking times wrap below the names.\n\n**Adaptation.** Keep every pin on its landmark. Preserve the relationship between stepped terrain and badge collection.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Outdoor recreation"
-    ],
-    "visitorGoals": [
-      "Plan a walk"
-    ],
-    "conversionActions": [
-      "Mark a trail complete"
-    ],
+    "industries": ["Outdoor recreation"],
+    "visitorGoals": ["Plan a walk"],
+    "conversionActions": ["Mark a trail complete"],
     "siteSize": "Interactive map",
-    "interactionTypes": [
-      "Route notes",
-      "Badge album"
-    ],
+    "interactionTypes": ["Route notes", "Badge album"],
     "keywords": [
       "Peak Quest",
       "cartoony",
@@ -149,9 +123,5 @@
       "Badge collection"
     ]
   },
-  "patterns": [
-    "Keep every pin on its landmark",
-    "Stepped terrain",
-    "Badge collection"
-  ]
+  "patterns": ["Keep every pin on its landmark", "Stepped terrain", "Badge collection"]
 }

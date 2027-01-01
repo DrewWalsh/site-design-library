@@ -13,7 +13,7 @@ test('Cartoon family, inspector, source prompt and phone comparison', async ({ p
   await expect(page.locator('#prompt')).not.toHaveValue(/undefined/);
   await page.goto('/compare?ids=101,111');
   await page.getByRole('button', { name: 'Phone', exact: true }).click();
-  await expect(page.locator('.g-compare-image.phone :is(iframe,img)')).toHaveCount(2);
+  await expect(page.locator('.g-compare-image.phone img')).toHaveCount(2);
 });
 
 test('Cartoon shops, visits and show passes retain selections', async ({ page }) => {

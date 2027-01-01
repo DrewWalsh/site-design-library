@@ -6,7 +6,7 @@
   "captures": [
     {
       "file": "/previews/110/desktop.jpg",
-      "url": "/previews/110/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/4a8f09aa9bd3fdf8-desktop.jpg",
       "route": "/preview/110-mallow-maker/start",
       "viewport": {
         "width": 1440,
@@ -20,7 +20,7 @@
     },
     {
       "file": "/previews/110/mobile.jpg",
-      "url": "/previews/110/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/1077f78b3232c9ce-mobile.jpg",
       "route": "/preview/110-mallow-maker/start",
       "viewport": {
         "width": 390,
@@ -34,7 +34,7 @@
     },
     {
       "file": "/previews/110/detail.jpg",
-      "url": "/previews/110/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/9a4b3b09904c9ae8-detail.jpg",
       "route": "/preview/110-mallow-maker/tag",
       "viewport": {
         "width": 1440,
@@ -48,7 +48,7 @@
     },
     {
       "file": "/previews/110/full-page.jpg",
-      "url": "/previews/110/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/110/4a8f09aa9bd3fdf8-full-page.jpg",
       "route": "/preview/110-mallow-maker/start",
       "viewport": {
         "width": 1440,

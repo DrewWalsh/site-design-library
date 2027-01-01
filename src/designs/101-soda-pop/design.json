@@ -5,12 +5,9 @@
   "name": "Soda Pop",
   "brand": "Zing!",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Make a drink feel fizzy before the first sip.",
-  "suitableFor": [
-    "Beverages",
-    "Shop"
-  ],
+  "suitableFor": ["Beverages", "Shop"],
   "character": "Expressive",
   "traits": {
     "composition": "Oversize slanted lettering faces a tilted can with dancing fruit. A dark ticker divides the billboard from the tasting counter.",
@@ -27,11 +24,7 @@
     "Flavour labels",
     "Six visible packing slots"
   ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/101-soda-pop/start",
   "states": [
     {
@@ -48,7 +41,7 @@
   "referenceImages": [
     {
       "file": "/previews/101/desktop.jpg",
-      "url": "/previews/101/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/101/856bcee40360efab-desktop.jpg",
       "route": "/preview/101-soda-pop/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +55,7 @@
     },
     {
       "file": "/previews/101/mobile.jpg",
-      "url": "/previews/101/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/101/e92ad5b90845b954-mobile.jpg",
       "route": "/preview/101-soda-pop/start",
       "viewport": {
         "width": 390,
@@ -76,7 +69,7 @@
     },
     {
       "file": "/previews/101/detail.jpg",
-      "url": "/previews/101/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/101/1bea5e8f645aa81d-detail.jpg",
       "route": "/preview/101-soda-pop/mix",
       "viewport": {
         "width": 1440,
@@ -90,7 +83,7 @@
     },
     {
       "file": "/previews/101/full-page.jpg",
-      "url": "/previews/101/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/101/c20df1c867e2b7ba-full-page.jpg",
       "route": "/preview/101-soda-pop/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +97,7 @@
     }
   ],
   "sourcePath": "src/designs/101-soda-pop",
-  "neighbours": [
-    "108",
-    "110"
-  ],
+  "neighbours": ["108", "110"],
   "palette": {
     "page": "#ffdb39",
     "surface": "#fff9df",
@@ -115,27 +105,15 @@
     "accent": "#ff6944",
     "pop": "#b0e783"
   },
-  "fonts": [
-    "Archivo Black",
-    "DM Sans"
-  ],
+  "fonts": ["Archivo Black", "DM Sans"],
   "brief": "**Purpose.** Make a drink feel fizzy before the first sip. Explore flavours at Zing!.\n\n**Composition.** Oversize slanted lettering faces a tilted can with dancing fruit. A dark ticker divides the billboard from the tasting counter.\n\n**Illustration and type.** Black keylines and a hard plum shadow pin the citrus cutouts to the yellow ground. Use Archivo Black for the display voice and DM Sans for reading.\n\n**Interaction.** Taste three flavours, change the label and pack any mix of six. The bag keeps the counts until emptied.\n\n**Small screens.** Stack the can below the short headline and wrap the tasting tabs.\n\n**Adaptation.** Keep the can at poster scale. Preserve the relationship between flavour labels and six visible packing slots.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Beverages"
-    ],
-    "visitorGoals": [
-      "Explore flavours"
-    ],
-    "conversionActions": [
-      "Build a case"
-    ],
+    "industries": ["Beverages"],
+    "visitorGoals": ["Explore flavours"],
+    "conversionActions": ["Build a case"],
     "siteSize": "Shop",
-    "interactionTypes": [
-      "Case builder",
-      "Your bag"
-    ],
+    "interactionTypes": ["Case builder", "Your bag"],
     "keywords": [
       "Zing!",
       "cartoony",
@@ -149,9 +127,5 @@
       "Six visible packing slots"
     ]
   },
-  "patterns": [
-    "Keep the can at poster scale",
-    "Flavour labels",
-    "Six visible packing slots"
-  ]
+  "patterns": ["Keep the can at poster scale", "Flavour labels", "Six visible packing slots"]
 }

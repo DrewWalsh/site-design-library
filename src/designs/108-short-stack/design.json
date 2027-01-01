@@ -5,12 +5,9 @@
   "name": "Short Stack",
   "brand": "Dot’s Diner",
   "family": "Cartoon & illustration",
-  "status": "needs-review",
+  "status": "ready",
   "thesis": "Order breakfast straight from a laminated diner menu.",
-  "suitableFor": [
-    "Restaurant",
-    "Menu"
-  ],
+  "suitableFor": ["Restaurant", "Menu"],
   "character": "Expressive",
   "traits": {
     "composition": "A checkerboard frames a double-page menu with an illustrated stack on the left and a ruled order pad on the right.",
@@ -22,16 +19,8 @@
     "motion": "Minimal"
   },
   "effort": "High",
-  "definingFeatures": [
-    "Use a centre fold",
-    "Syrup illustration",
-    "Ruled guest check"
-  ],
-  "adaptableChoices": [
-    "Fictional brand",
-    "Local catalogue and copy",
-    "Accent colours"
-  ],
+  "definingFeatures": ["Use a centre fold", "Syrup illustration", "Ruled guest check"],
+  "adaptableChoices": ["Fictional brand", "Local catalogue and copy", "Accent colours"],
   "entryRoute": "/preview/108-short-stack/start",
   "states": [
     {
@@ -48,7 +37,7 @@
   "referenceImages": [
     {
       "file": "/previews/108/desktop.jpg",
-      "url": "/previews/108/desktop.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/108/c058e52c6e9c3970-desktop.jpg",
       "route": "/preview/108-short-stack/start",
       "viewport": {
         "width": 1440,
@@ -62,7 +51,7 @@
     },
     {
       "file": "/previews/108/mobile.jpg",
-      "url": "/previews/108/mobile.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/108/515ac0e8d480b8f1-mobile.jpg",
       "route": "/preview/108-short-stack/start",
       "viewport": {
         "width": 390,
@@ -76,7 +65,7 @@
     },
     {
       "file": "/previews/108/detail.jpg",
-      "url": "/previews/108/detail.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/108/98271f1c783f84fc-detail.jpg",
       "route": "/preview/108-short-stack/plate",
       "viewport": {
         "width": 1440,
@@ -90,7 +79,7 @@
     },
     {
       "file": "/previews/108/full-page.jpg",
-      "url": "/previews/108/full-page.jpg",
+      "url": "https://drew-site-design-library.t3.tigrisfiles.io/references/108/cad461189ea16e7e-full-page.jpg",
       "route": "/preview/108-short-stack/start",
       "viewport": {
         "width": 1440,
@@ -104,10 +93,7 @@
     }
   ],
   "sourcePath": "src/designs/108-short-stack",
-  "neighbours": [
-    "101",
-    "103"
-  ],
+  "neighbours": ["101", "103"],
   "palette": {
     "page": "#b7e6d9",
     "surface": "#fff6df",
@@ -115,27 +101,15 @@
     "accent": "#dc4130",
     "pop": "#fbb633"
   },
-  "fonts": [
-    "Libre Baskerville",
-    "DM Sans"
-  ],
+  "fonts": ["Libre Baskerville", "DM Sans"],
   "brief": "**Purpose.** Order breakfast straight from a laminated diner menu. Choose breakfast at Dot’s Diner.\n\n**Composition.** A checkerboard frames a double-page menu with an illustrated stack on the left and a ruled order pad on the right.\n\n**Illustration and type.** Red pinstripes, a heavy italic wordmark and melting golden syrup evoke a roadside counter. Use Libre Baskerville for the display voice and DM Sans for reading.\n\n**Interaction.** Select a stack, customise its height and topping and add it to an itemised check. Remove individual plates to recalculate the total.\n\n**Small screens.** Read the sign and illustration first. The menu folds underneath with prices still aligned at the edge.\n\n**Adaptation.** Use a centre fold. Preserve the relationship between syrup illustration and ruled guest check.",
   "scope": "Independent Vue specimen with deterministic local data and two supporting routes.",
   "discovery": {
-    "industries": [
-      "Restaurant"
-    ],
-    "visitorGoals": [
-      "Choose breakfast"
-    ],
-    "conversionActions": [
-      "Build an order"
-    ],
+    "industries": ["Restaurant"],
+    "visitorGoals": ["Choose breakfast"],
+    "conversionActions": ["Build an order"],
     "siteSize": "Menu",
-    "interactionTypes": [
-      "Customise plate",
-      "Guest check"
-    ],
+    "interactionTypes": ["Customise plate", "Guest check"],
     "keywords": [
       "Dot’s Diner",
       "cartoony",
@@ -149,9 +123,5 @@
       "Ruled guest check"
     ]
   },
-  "patterns": [
-    "Use a centre fold",
-    "Syrup illustration",
-    "Ruled guest check"
-  ]
+  "patterns": ["Use a centre fold", "Syrup illustration", "Ruled guest check"]
 }
